@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# Generated data & outputs (reproducible from the pipeline)
+data/keypoints-*/
+runs/
+logs/
+
+# Dataset (never commit ~40 GB of videos)
+ASL_Citizen/
+
+# Second dataset (Sem-Lex: ~50k .webm clips)
+Sem_Lex/
+
+# Test cache
+.pytest_cache/

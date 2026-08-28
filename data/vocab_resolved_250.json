@@ -1,0 +1,2373 @@
+{
+  "generated": "2026-07-23T18:06:03",
+  "target_vocab_size": 275,
+  "training_vocab_size": 250,
+  "training_vocab": [
+    "ACCIDENT",
+    "AFRAID",
+    "AFTERNOON",
+    "AGAIN",
+    "ALWAYS",
+    "AND",
+    "ANGRY",
+    "ANSWER",
+    "ARRIVE",
+    "ASK",
+    "BABY",
+    "BAD",
+    "BANK",
+    "BATHROOM",
+    "BECAUSE",
+    "BETTER",
+    "BIG",
+    "BRING",
+    "BROTHER",
+    "BUSY",
+    "BUY",
+    "CALL",
+    "CAN",
+    "CANNOT",
+    "CAR",
+    "CHANGE",
+    "CHECK",
+    "CHILD",
+    "CHURCH",
+    "CITY",
+    "CLIENT",
+    "CLOSE",
+    "COLD",
+    "COME",
+    "COMPUTER",
+    "CONFUSED",
+    "CONGRATULATIONS",
+    "CONTINUE",
+    "COUSIN",
+    "CREATE",
+    "DANGER",
+    "DAY",
+    "DEAF",
+    "DECIDE",
+    "DIFFERENT",
+    "DISCUSS",
+    "DOCTOR",
+    "DOCUMENT",
+    "DRINK",
+    "DRIVE",
+    "EASY",
+    "EMAIL",
+    "EMPLOYEE",
+    "ENOUGH",
+    "EXAMPLE",
+    "EXCITED",
+    "FALSE",
+    "FAMILY",
+    "FAR",
+    "FAST",
+    "FATHER",
+    "FILE",
+    "FIND",
+    "FINISH",
+    "FIRE",
+    "FIRST",
+    "FOOD",
+    "FOUR",
+    "FREE",
+    "FRIEND",
+    "FROM",
+    "GIVE",
+    "GO",
+    "GOAL",
+    "GOOD",
+    "GOODBYE",
+    "GRANDFATHER",
+    "HAPPY",
+    "HARD",
+    "HAVE",
+    "HE",
+    "HEADACHE",
+    "HEAR",
+    "HEARING",
+    "HELLO",
+    "HELP",
+    "HOME",
+    "HOPE",
+    "HOSPITAL",
+    "HOT",
+    "HOUR",
+    "HOW",
+    "HUNDRED",
+    "HUNGRY",
+    "HUSBAND",
+    "IDEA",
+    "IF",
+    "IMPORTANT",
+    "IMPOSSIBLE",
+    "IN",
+    "INTERPRETER",
+    "INTRODUCE",
+    "JOIN",
+    "KNOW",
+    "LANGUAGE",
+    "LAST",
+    "LEARN",
+    "LEAVE",
+    "LIKE",
+    "LISTEN",
+    "LIVE",
+    "LOVE",
+    "MAKE",
+    "MAN",
+    "MANAGER",
+    "MANY",
+    "MAYBE",
+    "ME",
+    "MEDICINE",
+    "MEET",
+    "MEETING",
+    "MESSAGE",
+    "MINUTE",
+    "MONDAY",
+    "MONEY",
+    "MONTH",
+    "MORE",
+    "MORNING",
+    "MOST",
+    "MOVE",
+    "MUST",
+    "MY",
+    "NAME",
+    "NEAR",
+    "NEED",
+    "NEVER",
+    "NEW",
+    "NEXT",
+    "NICE",
+    "NIGHT",
+    "NO",
+    "NONE",
+    "NOT",
+    "NOTHING",
+    "NOW",
+    "OFFICE",
+    "OFTEN",
+    "OLD",
+    "ONE",
+    "ONLINE",
+    "OPEN",
+    "OR",
+    "OTHER",
+    "OUR",
+    "PAIN",
+    "PAY",
+    "PEOPLE",
+    "PERSON",
+    "PHONE",
+    "PLAN",
+    "PLEASE",
+    "POSSIBLE",
+    "PRACTICE",
+    "PROBLEM",
+    "PROJECT",
+    "RAIN",
+    "READ",
+    "READY",
+    "RECEIVE",
+    "REMEMBER",
+    "REST",
+    "RESTAURANT",
+    "RESULT",
+    "RIGHT",
+    "ROOM",
+    "SAD",
+    "SAFE",
+    "SAME",
+    "SCHEDULE",
+    "SEE",
+    "SELL",
+    "SEND",
+    "SHOULD",
+    "SHOW",
+    "SICK",
+    "SIGN",
+    "SISTER",
+    "SLEEP",
+    "SLOW",
+    "SMALL",
+    "SMILE",
+    "SON",
+    "SORRY",
+    "START",
+    "STOP",
+    "STORE",
+    "SUNDAY",
+    "TAKE",
+    "TALK",
+    "TASK",
+    "TEACH",
+    "TEAM",
+    "TELL",
+    "THANK-YOU",
+    "THERE",
+    "THEY",
+    "THINK",
+    "THIRSTY",
+    "THREE",
+    "THURSDAY",
+    "TIME",
+    "TIRED",
+    "TO",
+    "TODAY",
+    "TOMORROW",
+    "TRAVEL",
+    "TRUE",
+    "TRY",
+    "TWO",
+    "UNDER",
+    "UNDERSTAND",
+    "USE",
+    "VIDEO",
+    "VISIT",
+    "WAIT",
+    "WANT",
+    "WATER",
+    "WE",
+    "WEDNESDAY",
+    "WEEK",
+    "WELCOME",
+    "WHAT",
+    "WHEN",
+    "WHERE",
+    "WHICH",
+    "WHO",
+    "WHY",
+    "WITH",
+    "WITHOUT",
+    "WOMAN",
+    "WORK",
+    "WORRIED",
+    "WRITE",
+    "WRONG",
+    "YEAR",
+    "YES",
+    "YESTERDAY",
+    "YOU",
+    "YOUNG",
+    "YOUR"
+  ],
+  "variant_map": {
+    "ACCIDENT": [
+      "ACCIDENT"
+    ],
+    "AFRAID": [
+      "SCARED"
+    ],
+    "AFTERNOON": [
+      "AFTERNOON"
+    ],
+    "AGAIN": [
+      "AGAIN"
+    ],
+    "ALWAYS": [
+      "ALWAYS"
+    ],
+    "AND": [
+      "AND"
+    ],
+    "ANGRY": [
+      "ANGRY"
+    ],
+    "ANSWER": [
+      "ANSWER"
+    ],
+    "ARRIVE": [
+      "ARRIVE"
+    ],
+    "ASK": [
+      "ASK"
+    ],
+    "BABY": [
+      "BABY1",
+      "BABY2"
+    ],
+    "BAD": [
+      "BAD"
+    ],
+    "BANK": [
+      "BANK"
+    ],
+    "BATHROOM": [
+      "BATHROOM"
+    ],
+    "BECAUSE": [
+      "BECAUSE"
+    ],
+    "BETTER": [
+      "BETTER"
+    ],
+    "BIG": [
+      "BIG"
+    ],
+    "BRING": [
+      "BRING"
+    ],
+    "BROTHER": [
+      "BROTHER"
+    ],
+    "BUSY": [
+      "BUSY"
+    ],
+    "BUY": [
+      "BUY"
+    ],
+    "CALL": [
+      "CALL1",
+      "CALL2"
+    ],
+    "CAN": [
+      "CAN1",
+      "CAN2"
+    ],
+    "CANNOT": [
+      "CANNOT"
+    ],
+    "CAR": [
+      "CAR"
+    ],
+    "CHANGE": [
+      "CHANGE"
+    ],
+    "CHECK": [
+      "CHECK"
+    ],
+    "CHILD": [
+      "CHILD"
+    ],
+    "CHURCH": [
+      "CHURCH"
+    ],
+    "CITY": [
+      "CITY1",
+      "CITY2"
+    ],
+    "CLIENT": [
+      "CLIENT"
+    ],
+    "CLOSE": [
+      "CLOSE"
+    ],
+    "COLD": [
+      "COLD"
+    ],
+    "COME": [
+      "COME"
+    ],
+    "COMPUTER": [
+      "COMPUTER"
+    ],
+    "CONFUSED": [
+      "CONFUSED1",
+      "CONFUSED2"
+    ],
+    "CONGRATULATIONS": [
+      "CONGRATULATIONS"
+    ],
+    "CONTINUE": [
+      "CONTINUE"
+    ],
+    "COUSIN": [
+      "COUSIN"
+    ],
+    "CREATE": [
+      "CREATE"
+    ],
+    "DANGER": [
+      "DANGER"
+    ],
+    "DAY": [
+      "DAY"
+    ],
+    "DEAF": [
+      "DEAF1",
+      "DEAF2"
+    ],
+    "DECIDE": [
+      "DECIDE1",
+      "DECIDE2"
+    ],
+    "DIFFERENT": [
+      "DIFFERENT"
+    ],
+    "DISCUSS": [
+      "DISCUSS"
+    ],
+    "DOCTOR": [
+      "DOCTOR1",
+      "DOCTOR2"
+    ],
+    "DOCUMENT": [
+      "DOCUMENT"
+    ],
+    "DRINK": [
+      "DRINK1",
+      "DRINK2"
+    ],
+    "DRIVE": [
+      "DRIVE"
+    ],
+    "EASY": [
+      "EASY"
+    ],
+    "EMAIL": [
+      "EMAIL"
+    ],
+    "EMPLOYEE": [
+      "STAFF"
+    ],
+    "ENOUGH": [
+      "ENOUGH"
+    ],
+    "EXAMPLE": [
+      "EXAMPLE"
+    ],
+    "EXCITED": [
+      "EXCITED"
+    ],
+    "FALSE": [
+      "FAKE"
+    ],
+    "FAMILY": [
+      "FAMILY"
+    ],
+    "FAR": [
+      "FAR"
+    ],
+    "FAST": [
+      "FAST"
+    ],
+    "FATHER": [
+      "FATHER"
+    ],
+    "FILE": [
+      "FILE1",
+      "FILE2",
+      "FILE3"
+    ],
+    "FIND": [
+      "FIND"
+    ],
+    "FINISH": [
+      "FINISH"
+    ],
+    "FIRE": [
+      "FIRE"
+    ],
+    "FIRST": [
+      "FIRST"
+    ],
+    "FOOD": [
+      "EAT1",
+      "EAT2"
+    ],
+    "FOUR": [
+      "FOUR"
+    ],
+    "FREE": [
+      "FREE"
+    ],
+    "FRIEND": [
+      "FRIEND"
+    ],
+    "FROM": [
+      "FROM"
+    ],
+    "GIVE": [
+      "GIVE"
+    ],
+    "GO": [
+      "GO"
+    ],
+    "GOAL": [
+      "GOAL"
+    ],
+    "GOOD": [
+      "GOOD"
+    ],
+    "GOODBYE": [
+      "BYE"
+    ],
+    "GRANDFATHER": [
+      "GRANDFATHER"
+    ],
+    "HAPPY": [
+      "HAPPY"
+    ],
+    "HARD": [
+      "HARD"
+    ],
+    "HAVE": [
+      "HAVE"
+    ],
+    "HE": [
+      "HE"
+    ],
+    "HEADACHE": [
+      "HEADACHE"
+    ],
+    "HEAR": [
+      "HEAR1",
+      "HEAR2"
+    ],
+    "HEARING": [
+      "HEARING"
+    ],
+    "HELLO": [
+      "HELLO"
+    ],
+    "HELP": [
+      "HELP"
+    ],
+    "HOME": [
+      "HOME"
+    ],
+    "HOPE": [
+      "HOPE"
+    ],
+    "HOSPITAL": [
+      "HOSPITAL1",
+      "HOSPITAL2"
+    ],
+    "HOT": [
+      "HOT"
+    ],
+    "HOUR": [
+      "HOUR"
+    ],
+    "HOW": [
+      "HOW1",
+      "HOW2"
+    ],
+    "HUNDRED": [
+      "HUNDRED"
+    ],
+    "HUNGRY": [
+      "HUNGRY"
+    ],
+    "HUSBAND": [
+      "HUSBAND"
+    ],
+    "IDEA": [
+      "IDEA"
+    ],
+    "IF": [
+      "IF"
+    ],
+    "IMPORTANT": [
+      "IMPORTANT"
+    ],
+    "IMPOSSIBLE": [
+      "IMPOSSIBLE"
+    ],
+    "IN": [
+      "IN"
+    ],
+    "INTERPRETER": [
+      "INTERPRETER"
+    ],
+    "INTRODUCE": [
+      "INTRODUCE"
+    ],
+    "JOIN": [
+      "JOIN"
+    ],
+    "KNOW": [
+      "KNOW"
+    ],
+    "LANGUAGE": [
+      "LANGUAGE"
+    ],
+    "LAST": [
+      "LAST"
+    ],
+    "LEARN": [
+      "LEARN"
+    ],
+    "LEAVE": [
+      "LEAVE"
+    ],
+    "LIKE": [
+      "LIKE"
+    ],
+    "LISTEN": [
+      "LISTEN"
+    ],
+    "LIVE": [
+      "LIVE1",
+      "LIVE2"
+    ],
+    "LOVE": [
+      "LOVE"
+    ],
+    "MAKE": [
+      "MAKE"
+    ],
+    "MAN": [
+      "MAN"
+    ],
+    "MANAGER": [
+      "BOSS"
+    ],
+    "MANY": [
+      "MANY"
+    ],
+    "MAYBE": [
+      "MAYBE"
+    ],
+    "ME": [
+      "ME"
+    ],
+    "MEDICINE": [
+      "MEDICINE"
+    ],
+    "MEET": [
+      "MEET"
+    ],
+    "MEETING": [
+      "MEETING"
+    ],
+    "MESSAGE": [
+      "TEXT"
+    ],
+    "MINUTE": [
+      "MINUTE"
+    ],
+    "MONDAY": [
+      "MONDAY"
+    ],
+    "MONEY": [
+      "MONEY1",
+      "MONEY2"
+    ],
+    "MONTH": [
+      "MONTH"
+    ],
+    "MORE": [
+      "MORE"
+    ],
+    "MORNING": [
+      "MORNING"
+    ],
+    "MOST": [
+      "MOST"
+    ],
+    "MOVE": [
+      "MOVE"
+    ],
+    "MUST": [
+      "MUST"
+    ],
+    "MY": [
+      "MY"
+    ],
+    "NAME": [
+      "NAME"
+    ],
+    "NEAR": [
+      "NEAR"
+    ],
+    "NEED": [
+      "NEED"
+    ],
+    "NEVER": [
+      "NEVER"
+    ],
+    "NEW": [
+      "NEW"
+    ],
+    "NEXT": [
+      "NEXT"
+    ],
+    "NICE": [
+      "NICE"
+    ],
+    "NIGHT": [
+      "NIGHT1",
+      "NIGHT2"
+    ],
+    "NO": [
+      "NO"
+    ],
+    "NONE": [
+      "NONE"
+    ],
+    "NOT": [
+      "NOT"
+    ],
+    "NOTHING": [
+      "NOTHING1",
+      "NOTHING2"
+    ],
+    "NOW": [
+      "NOW"
+    ],
+    "OFFICE": [
+      "OFFICE"
+    ],
+    "OFTEN": [
+      "OFTEN"
+    ],
+    "OLD": [
+      "OLD"
+    ],
+    "ONE": [
+      "ONE"
+    ],
+    "ONLINE": [
+      "INTERNET"
+    ],
+    "OPEN": [
+      "OPEN"
+    ],
+    "OR": [
+      "OR"
+    ],
+    "OTHER": [
+      "OTHER"
+    ],
+    "OUR": [
+      "OUR"
+    ],
+    "PAIN": [
+      "PAIN"
+    ],
+    "PAY": [
+      "PAY"
+    ],
+    "PEOPLE": [
+      "PEOPLE"
+    ],
+    "PERSON": [
+      "PERSON"
+    ],
+    "PHONE": [
+      "PHONE"
+    ],
+    "PLAN": [
+      "PLAN"
+    ],
+    "PLEASE": [
+      "PLEASE"
+    ],
+    "POSSIBLE": [
+      "POSSIBLE"
+    ],
+    "PRACTICE": [
+      "PRACTICE"
+    ],
+    "PROBLEM": [
+      "PROBLEM1",
+      "PROBLEM2"
+    ],
+    "PROJECT": [
+      "PROJECT"
+    ],
+    "RAIN": [
+      "RAIN"
+    ],
+    "READ": [
+      "READ"
+    ],
+    "READY": [
+      "READY"
+    ],
+    "RECEIVE": [
+      "GET"
+    ],
+    "REMEMBER": [
+      "REMEMBER1",
+      "REMEMBER2"
+    ],
+    "REST": [
+      "REST"
+    ],
+    "RESTAURANT": [
+      "RESTAURANT"
+    ],
+    "RESULT": [
+      "RESULT"
+    ],
+    "RIGHT": [
+      "RIGHT1",
+      "RIGHT2",
+      "RIGHT3"
+    ],
+    "ROOM": [
+      "ROOM"
+    ],
+    "SAD": [
+      "SAD"
+    ],
+    "SAFE": [
+      "SAFE"
+    ],
+    "SAME": [
+      "SAME1",
+      "SAME2"
+    ],
+    "SCHEDULE": [
+      "CALENDAR1",
+      "CALENDAR2"
+    ],
+    "SEE": [
+      "SEE"
+    ],
+    "SELL": [
+      "SELL"
+    ],
+    "SEND": [
+      "SEND"
+    ],
+    "SHOULD": [
+      "SHOULD"
+    ],
+    "SHOW": [
+      "SHOW"
+    ],
+    "SICK": [
+      "SICK"
+    ],
+    "SIGN": [
+      "SIGN"
+    ],
+    "SISTER": [
+      "SISTER"
+    ],
+    "SLEEP": [
+      "SLEEP"
+    ],
+    "SLOW": [
+      "SLOW"
+    ],
+    "SMALL": [
+      "SMALL"
+    ],
+    "SMILE": [
+      "SMILE1",
+      "SMILE2"
+    ],
+    "SON": [
+      "SON"
+    ],
+    "SORRY": [
+      "SORRY"
+    ],
+    "START": [
+      "START"
+    ],
+    "STOP": [
+      "STOP"
+    ],
+    "STORE": [
+      "SHOP1",
+      "SHOP2"
+    ],
+    "SUNDAY": [
+      "SUNDAY"
+    ],
+    "TAKE": [
+      "TAKE"
+    ],
+    "TALK": [
+      "TALK1",
+      "TALK2"
+    ],
+    "TASK": [
+      "DUTY"
+    ],
+    "TEACH": [
+      "TEACH1",
+      "TEACH2"
+    ],
+    "TEAM": [
+      "TEAM"
+    ],
+    "TELL": [
+      "TELL"
+    ],
+    "THANK-YOU": [
+      "THANKYOU"
+    ],
+    "THERE": [
+      "THERE"
+    ],
+    "THEY": [
+      "THEY1",
+      "THEY2"
+    ],
+    "THINK": [
+      "THINK"
+    ],
+    "THIRSTY": [
+      "THIRSTY"
+    ],
+    "THREE": [
+      "THREE"
+    ],
+    "THURSDAY": [
+      "THURSDAY"
+    ],
+    "TIME": [
+      "TIME"
+    ],
+    "TIRED": [
+      "TIRED"
+    ],
+    "TO": [
+      "TO"
+    ],
+    "TODAY": [
+      "TODAY"
+    ],
+    "TOMORROW": [
+      "TOMORROW"
+    ],
+    "TRAVEL": [
+      "TRAVEL"
+    ],
+    "TRUE": [
+      "TRUE"
+    ],
+    "TRY": [
+      "TRY"
+    ],
+    "TWO": [
+      "TWO"
+    ],
+    "UNDER": [
+      "UNDER"
+    ],
+    "UNDERSTAND": [
+      "UNDERSTAND"
+    ],
+    "USE": [
+      "USE"
+    ],
+    "VIDEO": [
+      "FILM",
+      "MOVIE1",
+      "MOVIE2"
+    ],
+    "VISIT": [
+      "VISIT"
+    ],
+    "WAIT": [
+      "WAIT"
+    ],
+    "WANT": [
+      "WANT1",
+      "WANT2"
+    ],
+    "WATER": [
+      "WATER"
+    ],
+    "WE": [
+      "WE"
+    ],
+    "WEDNESDAY": [
+      "WEDNESDAY"
+    ],
+    "WEEK": [
+      "WEEK"
+    ],
+    "WELCOME": [
+      "WELCOME1",
+      "WELCOME2"
+    ],
+    "WHAT": [
+      "WHAT1",
+      "WHAT2"
+    ],
+    "WHEN": [
+      "WHEN"
+    ],
+    "WHERE": [
+      "WHERE"
+    ],
+    "WHICH": [
+      "WHICH"
+    ],
+    "WHO": [
+      "WHO"
+    ],
+    "WHY": [
+      "WHY"
+    ],
+    "WITH": [
+      "WITH"
+    ],
+    "WITHOUT": [
+      "WITHOUT"
+    ],
+    "WOMAN": [
+      "WOMAN1",
+      "WOMAN2"
+    ],
+    "WORK": [
+      "WORK"
+    ],
+    "WORRIED": [
+      "WORRY"
+    ],
+    "WRITE": [
+      "WRITE"
+    ],
+    "WRONG": [
+      "WRONG"
+    ],
+    "YEAR": [
+      "YEAR"
+    ],
+    "YES": [
+      "YES"
+    ],
+    "YESTERDAY": [
+      "YESTERDAY"
+    ],
+    "YOU": [
+      "YOU"
+    ],
+    "YOUNG": [
+      "YOUNG"
+    ],
+    "YOUR": [
+      "YOUR"
+    ]
+  },
+  "aliases_applied": {
+    "GOODBYE": [
+      "BYE"
+    ],
+    "WORRIED": [
+      "WORRY"
+    ],
+    "AFRAID": [
+      "SCARED"
+    ],
+    "STORE": [
+      "SHOP1",
+      "SHOP2"
+    ],
+    "RECEIVE": [
+      "GET"
+    ],
+    "ONLINE": [
+      "INTERNET"
+    ],
+    "SCHEDULE": [
+      "CALENDAR1",
+      "CALENDAR2"
+    ],
+    "FOOD": [
+      "EAT1",
+      "EAT2"
+    ],
+    "VIDEO": [
+      "FILM",
+      "MOVIE1",
+      "MOVIE2"
+    ],
+    "MANAGER": [
+      "BOSS"
+    ],
+    "EMPLOYEE": [
+      "STAFF"
+    ],
+    "FALSE": [
+      "FAKE"
+    ],
+    "MESSAGE": [
+      "TEXT"
+    ],
+    "TASK": [
+      "DUTY"
+    ]
+  },
+  "missing": [
+    "HI",
+    "GOOD-MORNING",
+    "GOOD-AFTERNOON",
+    "GOOD-NIGHT",
+    "SEE-YOU-LATER",
+    "EXCUSE-ME",
+    "SHE",
+    "DON'T-UNDERSTAND",
+    "EXPLAIN",
+    "QUESTION",
+    "REPEAT",
+    "JOB",
+    "COMPANY",
+    "CUSTOMER",
+    "SOLUTION",
+    "DEADLINE",
+    "BUILD",
+    "SEARCH",
+    "HOW-MANY",
+    "HOW-MUCH",
+    "MAY",
+    "CORRECT",
+    "FIVE",
+    "TEN",
+    "EMERGENCY"
+  ],
+  "per_split_counts": {
+    "ACCIDENT": {
+      "train": 14,
+      "val": 4,
+      "test": 11
+    },
+    "AFRAID": {
+      "train": 14,
+      "val": 4,
+      "test": 14
+    },
+    "AFTERNOON": {
+      "train": 14,
+      "val": 4,
+      "test": 12
+    },
+    "AGAIN": {
+      "train": 13,
+      "val": 4,
+      "test": 12
+    },
+    "ALWAYS": {
+      "train": 16,
+      "val": 5,
+      "test": 10
+    },
+    "AND": {
+      "train": 15,
+      "val": 3,
+      "test": 14
+    },
+    "ANGRY": {
+      "train": 14,
+      "val": 3,
+      "test": 15
+    },
+    "ANSWER": {
+      "train": 16,
+      "val": 3,
+      "test": 12
+    },
+    "ARRIVE": {
+      "train": 15,
+      "val": 3,
+      "test": 11
+    },
+    "ASK": {
+      "train": 14,
+      "val": 4,
+      "test": 13
+    },
+    "BABY": {
+      "train": 31,
+      "val": 7,
+      "test": 23
+    },
+    "BAD": {
+      "train": 13,
+      "val": 4,
+      "test": 13
+    },
+    "BANK": {
+      "train": 14,
+      "val": 3,
+      "test": 14
+    },
+    "BATHROOM": {
+      "train": 14,
+      "val": 3,
+      "test": 14
+    },
+    "BECAUSE": {
+      "train": 14,
+      "val": 3,
+      "test": 15
+    },
+    "BETTER": {
+      "train": 14,
+      "val": 3,
+      "test": 14
+    },
+    "BIG": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "BRING": {
+      "train": 13,
+      "val": 4,
+      "test": 14
+    },
+    "BROTHER": {
+      "train": 16,
+      "val": 3,
+      "test": 13
+    },
+    "BUSY": {
+      "train": 16,
+      "val": 3,
+      "test": 12
+    },
+    "BUY": {
+      "train": 16,
+      "val": 4,
+      "test": 11
+    },
+    "CALL": {
+      "train": 30,
+      "val": 6,
+      "test": 24
+    },
+    "CAN": {
+      "train": 30,
+      "val": 8,
+      "test": 23
+    },
+    "CANNOT": {
+      "train": 16,
+      "val": 3,
+      "test": 12
+    },
+    "CAR": {
+      "train": 15,
+      "val": 3,
+      "test": 11
+    },
+    "CHANGE": {
+      "train": 13,
+      "val": 5,
+      "test": 11
+    },
+    "CHECK": {
+      "train": 14,
+      "val": 4,
+      "test": 12
+    },
+    "CHILD": {
+      "train": 16,
+      "val": 5,
+      "test": 10
+    },
+    "CHURCH": {
+      "train": 16,
+      "val": 3,
+      "test": 11
+    },
+    "CITY": {
+      "train": 29,
+      "val": 6,
+      "test": 28
+    },
+    "CLIENT": {
+      "train": 16,
+      "val": 3,
+      "test": 12
+    },
+    "CLOSE": {
+      "train": 17,
+      "val": 4,
+      "test": 11
+    },
+    "COLD": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "COME": {
+      "train": 15,
+      "val": 3,
+      "test": 12
+    },
+    "COMPUTER": {
+      "train": 15,
+      "val": 4,
+      "test": 11
+    },
+    "CONFUSED": {
+      "train": 28,
+      "val": 9,
+      "test": 23
+    },
+    "CONGRATULATIONS": {
+      "train": 13,
+      "val": 6,
+      "test": 12
+    },
+    "CONTINUE": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "COUSIN": {
+      "train": 14,
+      "val": 4,
+      "test": 13
+    },
+    "CREATE": {
+      "train": 14,
+      "val": 5,
+      "test": 11
+    },
+    "DANGER": {
+      "train": 14,
+      "val": 5,
+      "test": 11
+    },
+    "DAY": {
+      "train": 16,
+      "val": 3,
+      "test": 10
+    },
+    "DEAF": {
+      "train": 30,
+      "val": 7,
+      "test": 25
+    },
+    "DECIDE": {
+      "train": 32,
+      "val": 6,
+      "test": 23
+    },
+    "DIFFERENT": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "DISCUSS": {
+      "train": 16,
+      "val": 3,
+      "test": 12
+    },
+    "DOCTOR": {
+      "train": 28,
+      "val": 8,
+      "test": 25
+    },
+    "DOCUMENT": {
+      "train": 14,
+      "val": 4,
+      "test": 12
+    },
+    "DRINK": {
+      "train": 28,
+      "val": 9,
+      "test": 24
+    },
+    "DRIVE": {
+      "train": 15,
+      "val": 3,
+      "test": 12
+    },
+    "EASY": {
+      "train": 17,
+      "val": 3,
+      "test": 11
+    },
+    "EMAIL": {
+      "train": 12,
+      "val": 6,
+      "test": 12
+    },
+    "EMPLOYEE": {
+      "train": 15,
+      "val": 3,
+      "test": 12
+    },
+    "ENOUGH": {
+      "train": 17,
+      "val": 3,
+      "test": 11
+    },
+    "EXAMPLE": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "EXCITED": {
+      "train": 14,
+      "val": 5,
+      "test": 11
+    },
+    "FALSE": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "FAMILY": {
+      "train": 15,
+      "val": 3,
+      "test": 12
+    },
+    "FAR": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "FAST": {
+      "train": 16,
+      "val": 3,
+      "test": 12
+    },
+    "FATHER": {
+      "train": 14,
+      "val": 3,
+      "test": 12
+    },
+    "FILE": {
+      "train": 44,
+      "val": 9,
+      "test": 38
+    },
+    "FIND": {
+      "train": 14,
+      "val": 4,
+      "test": 13
+    },
+    "FINISH": {
+      "train": 15,
+      "val": 3,
+      "test": 14
+    },
+    "FIRE": {
+      "train": 15,
+      "val": 3,
+      "test": 13
+    },
+    "FIRST": {
+      "train": 14,
+      "val": 4,
+      "test": 13
+    },
+    "FOOD": {
+      "train": 30,
+      "val": 7,
+      "test": 26
+    },
+    "FOUR": {
+      "train": 15,
+      "val": 3,
+      "test": 14
+    },
+    "FREE": {
+      "train": 14,
+      "val": 4,
+      "test": 11
+    },
+    "FRIEND": {
+      "train": 15,
+      "val": 3,
+      "test": 11
+    },
+    "FROM": {
+      "train": 14,
+      "val": 5,
+      "test": 12
+    },
+    "GIVE": {
+      "train": 15,
+      "val": 4,
+      "test": 11
+    },
+    "GO": {
+      "train": 15,
+      "val": 3,
+      "test": 13
+    },
+    "GOAL": {
+      "train": 15,
+      "val": 3,
+      "test": 12
+    },
+    "GOOD": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "GOODBYE": {
+      "train": 15,
+      "val": 3,
+      "test": 12
+    },
+    "GRANDFATHER": {
+      "train": 13,
+      "val": 3,
+      "test": 14
+    },
+    "HAPPY": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "HARD": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "HAVE": {
+      "train": 14,
+      "val": 4,
+      "test": 12
+    },
+    "HE": {
+      "train": 14,
+      "val": 4,
+      "test": 12
+    },
+    "HEADACHE": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "HEAR": {
+      "train": 29,
+      "val": 8,
+      "test": 23
+    },
+    "HEARING": {
+      "train": 14,
+      "val": 4,
+      "test": 14
+    },
+    "HELLO": {
+      "train": 14,
+      "val": 4,
+      "test": 14
+    },
+    "HELP": {
+      "train": 13,
+      "val": 5,
+      "test": 13
+    },
+    "HOME": {
+      "train": 14,
+      "val": 4,
+      "test": 13
+    },
+    "HOPE": {
+      "train": 17,
+      "val": 4,
+      "test": 11
+    },
+    "HOSPITAL": {
+      "train": 29,
+      "val": 7,
+      "test": 27
+    },
+    "HOT": {
+      "train": 16,
+      "val": 4,
+      "test": 11
+    },
+    "HOUR": {
+      "train": 13,
+      "val": 4,
+      "test": 13
+    },
+    "HOW": {
+      "train": 31,
+      "val": 6,
+      "test": 25
+    },
+    "HUNDRED": {
+      "train": 14,
+      "val": 4,
+      "test": 12
+    },
+    "HUNGRY": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "HUSBAND": {
+      "train": 14,
+      "val": 4,
+      "test": 14
+    },
+    "IDEA": {
+      "train": 15,
+      "val": 3,
+      "test": 11
+    },
+    "IF": {
+      "train": 15,
+      "val": 4,
+      "test": 11
+    },
+    "IMPORTANT": {
+      "train": 14,
+      "val": 3,
+      "test": 15
+    },
+    "IMPOSSIBLE": {
+      "train": 17,
+      "val": 3,
+      "test": 11
+    },
+    "IN": {
+      "train": 15,
+      "val": 5,
+      "test": 11
+    },
+    "INTERPRETER": {
+      "train": 15,
+      "val": 4,
+      "test": 11
+    },
+    "INTRODUCE": {
+      "train": 16,
+      "val": 3,
+      "test": 12
+    },
+    "JOIN": {
+      "train": 14,
+      "val": 4,
+      "test": 12
+    },
+    "KNOW": {
+      "train": 14,
+      "val": 4,
+      "test": 13
+    },
+    "LANGUAGE": {
+      "train": 15,
+      "val": 4,
+      "test": 11
+    },
+    "LAST": {
+      "train": 14,
+      "val": 4,
+      "test": 13
+    },
+    "LEARN": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "LEAVE": {
+      "train": 15,
+      "val": 3,
+      "test": 12
+    },
+    "LIKE": {
+      "train": 15,
+      "val": 3,
+      "test": 12
+    },
+    "LISTEN": {
+      "train": 12,
+      "val": 6,
+      "test": 12
+    },
+    "LIVE": {
+      "train": 27,
+      "val": 9,
+      "test": 24
+    },
+    "LOVE": {
+      "train": 13,
+      "val": 5,
+      "test": 12
+    },
+    "MAKE": {
+      "train": 14,
+      "val": 4,
+      "test": 13
+    },
+    "MAN": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "MANAGER": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "MANY": {
+      "train": 13,
+      "val": 6,
+      "test": 12
+    },
+    "MAYBE": {
+      "train": 14,
+      "val": 4,
+      "test": 14
+    },
+    "ME": {
+      "train": 13,
+      "val": 5,
+      "test": 13
+    },
+    "MEDICINE": {
+      "train": 15,
+      "val": 3,
+      "test": 13
+    },
+    "MEET": {
+      "train": 16,
+      "val": 3,
+      "test": 10
+    },
+    "MEETING": {
+      "train": 13,
+      "val": 4,
+      "test": 12
+    },
+    "MESSAGE": {
+      "train": 15,
+      "val": 3,
+      "test": 14
+    },
+    "MINUTE": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "MONDAY": {
+      "train": 14,
+      "val": 4,
+      "test": 13
+    },
+    "MONEY": {
+      "train": 30,
+      "val": 7,
+      "test": 25
+    },
+    "MONTH": {
+      "train": 15,
+      "val": 4,
+      "test": 11
+    },
+    "MORE": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "MORNING": {
+      "train": 14,
+      "val": 4,
+      "test": 14
+    },
+    "MOST": {
+      "train": 16,
+      "val": 3,
+      "test": 12
+    },
+    "MOVE": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "MUST": {
+      "train": 15,
+      "val": 3,
+      "test": 13
+    },
+    "MY": {
+      "train": 13,
+      "val": 4,
+      "test": 13
+    },
+    "NAME": {
+      "train": 14,
+      "val": 4,
+      "test": 14
+    },
+    "NEAR": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "NEED": {
+      "train": 15,
+      "val": 3,
+      "test": 12
+    },
+    "NEVER": {
+      "train": 15,
+      "val": 3,
+      "test": 13
+    },
+    "NEW": {
+      "train": 14,
+      "val": 4,
+      "test": 13
+    },
+    "NEXT": {
+      "train": 15,
+      "val": 3,
+      "test": 13
+    },
+    "NICE": {
+      "train": 16,
+      "val": 3,
+      "test": 12
+    },
+    "NIGHT": {
+      "train": 27,
+      "val": 8,
+      "test": 27
+    },
+    "NO": {
+      "train": 16,
+      "val": 3,
+      "test": 11
+    },
+    "NONE": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "NOT": {
+      "train": 14,
+      "val": 4,
+      "test": 12
+    },
+    "NOTHING": {
+      "train": 31,
+      "val": 8,
+      "test": 23
+    },
+    "NOW": {
+      "train": 15,
+      "val": 3,
+      "test": 12
+    },
+    "OFFICE": {
+      "train": 13,
+      "val": 4,
+      "test": 13
+    },
+    "OFTEN": {
+      "train": 15,
+      "val": 3,
+      "test": 13
+    },
+    "OLD": {
+      "train": 13,
+      "val": 4,
+      "test": 13
+    },
+    "ONE": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "ONLINE": {
+      "train": 13,
+      "val": 4,
+      "test": 13
+    },
+    "OPEN": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "OR": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "OTHER": {
+      "train": 17,
+      "val": 4,
+      "test": 11
+    },
+    "OUR": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "PAIN": {
+      "train": 14,
+      "val": 4,
+      "test": 14
+    },
+    "PAY": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "PEOPLE": {
+      "train": 16,
+      "val": 3,
+      "test": 12
+    },
+    "PERSON": {
+      "train": 15,
+      "val": 3,
+      "test": 14
+    },
+    "PHONE": {
+      "train": 12,
+      "val": 5,
+      "test": 12
+    },
+    "PLAN": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "PLEASE": {
+      "train": 14,
+      "val": 4,
+      "test": 13
+    },
+    "POSSIBLE": {
+      "train": 14,
+      "val": 4,
+      "test": 13
+    },
+    "PRACTICE": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "PROBLEM": {
+      "train": 29,
+      "val": 7,
+      "test": 25
+    },
+    "PROJECT": {
+      "train": 14,
+      "val": 5,
+      "test": 12
+    },
+    "RAIN": {
+      "train": 14,
+      "val": 3,
+      "test": 15
+    },
+    "READ": {
+      "train": 14,
+      "val": 4,
+      "test": 13
+    },
+    "READY": {
+      "train": 14,
+      "val": 4,
+      "test": 12
+    },
+    "RECEIVE": {
+      "train": 14,
+      "val": 4,
+      "test": 13
+    },
+    "REMEMBER": {
+      "train": 29,
+      "val": 7,
+      "test": 25
+    },
+    "REST": {
+      "train": 13,
+      "val": 4,
+      "test": 13
+    },
+    "RESTAURANT": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "RESULT": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "RIGHT": {
+      "train": 46,
+      "val": 11,
+      "test": 37
+    },
+    "ROOM": {
+      "train": 15,
+      "val": 4,
+      "test": 11
+    },
+    "SAD": {
+      "train": 14,
+      "val": 4,
+      "test": 12
+    },
+    "SAFE": {
+      "train": 13,
+      "val": 5,
+      "test": 11
+    },
+    "SAME": {
+      "train": 27,
+      "val": 7,
+      "test": 28
+    },
+    "SCHEDULE": {
+      "train": 29,
+      "val": 7,
+      "test": 24
+    },
+    "SEE": {
+      "train": 15,
+      "val": 3,
+      "test": 13
+    },
+    "SELL": {
+      "train": 15,
+      "val": 3,
+      "test": 11
+    },
+    "SEND": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "SHOULD": {
+      "train": 14,
+      "val": 4,
+      "test": 12
+    },
+    "SHOW": {
+      "train": 15,
+      "val": 3,
+      "test": 12
+    },
+    "SICK": {
+      "train": 14,
+      "val": 4,
+      "test": 13
+    },
+    "SIGN": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "SISTER": {
+      "train": 14,
+      "val": 5,
+      "test": 12
+    },
+    "SLEEP": {
+      "train": 13,
+      "val": 5,
+      "test": 12
+    },
+    "SLOW": {
+      "train": 15,
+      "val": 3,
+      "test": 14
+    },
+    "SMALL": {
+      "train": 16,
+      "val": 3,
+      "test": 12
+    },
+    "SMILE": {
+      "train": 30,
+      "val": 7,
+      "test": 24
+    },
+    "SON": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "SORRY": {
+      "train": 15,
+      "val": 3,
+      "test": 12
+    },
+    "START": {
+      "train": 13,
+      "val": 5,
+      "test": 12
+    },
+    "STOP": {
+      "train": 16,
+      "val": 3,
+      "test": 12
+    },
+    "STORE": {
+      "train": 27,
+      "val": 10,
+      "test": 26
+    },
+    "SUNDAY": {
+      "train": 14,
+      "val": 4,
+      "test": 12
+    },
+    "TAKE": {
+      "train": 16,
+      "val": 3,
+      "test": 11
+    },
+    "TALK": {
+      "train": 28,
+      "val": 7,
+      "test": 27
+    },
+    "TASK": {
+      "train": 14,
+      "val": 4,
+      "test": 12
+    },
+    "TEACH": {
+      "train": 33,
+      "val": 6,
+      "test": 23
+    },
+    "TEAM": {
+      "train": 16,
+      "val": 4,
+      "test": 12
+    },
+    "TELL": {
+      "train": 15,
+      "val": 3,
+      "test": 12
+    },
+    "THANK-YOU": {
+      "train": 16,
+      "val": 3,
+      "test": 12
+    },
+    "THERE": {
+      "train": 14,
+      "val": 4,
+      "test": 12
+    },
+    "THEY": {
+      "train": 29,
+      "val": 6,
+      "test": 23
+    },
+    "THINK": {
+      "train": 16,
+      "val": 3,
+      "test": 12
+    },
+    "THIRSTY": {
+      "train": 14,
+      "val": 3,
+      "test": 12
+    },
+    "THREE": {
+      "train": 14,
+      "val": 3,
+      "test": 14
+    },
+    "THURSDAY": {
+      "train": 13,
+      "val": 5,
+      "test": 12
+    },
+    "TIME": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "TIRED": {
+      "train": 13,
+      "val": 4,
+      "test": 13
+    },
+    "TO": {
+      "train": 13,
+      "val": 4,
+      "test": 12
+    },
+    "TODAY": {
+      "train": 15,
+      "val": 4,
+      "test": 11
+    },
+    "TOMORROW": {
+      "train": 16,
+      "val": 4,
+      "test": 10
+    },
+    "TRAVEL": {
+      "train": 15,
+      "val": 3,
+      "test": 14
+    },
+    "TRUE": {
+      "train": 13,
+      "val": 6,
+      "test": 12
+    },
+    "TRY": {
+      "train": 14,
+      "val": 4,
+      "test": 12
+    },
+    "TWO": {
+      "train": 14,
+      "val": 4,
+      "test": 14
+    },
+    "UNDER": {
+      "train": 14,
+      "val": 4,
+      "test": 12
+    },
+    "UNDERSTAND": {
+      "train": 14,
+      "val": 4,
+      "test": 14
+    },
+    "USE": {
+      "train": 15,
+      "val": 4,
+      "test": 11
+    },
+    "VIDEO": {
+      "train": 45,
+      "val": 11,
+      "test": 38
+    },
+    "VISIT": {
+      "train": 14,
+      "val": 5,
+      "test": 11
+    },
+    "WAIT": {
+      "train": 13,
+      "val": 4,
+      "test": 13
+    },
+    "WANT": {
+      "train": 31,
+      "val": 7,
+      "test": 24
+    },
+    "WATER": {
+      "train": 14,
+      "val": 4,
+      "test": 12
+    },
+    "WE": {
+      "train": 16,
+      "val": 3,
+      "test": 12
+    },
+    "WEDNESDAY": {
+      "train": 13,
+      "val": 5,
+      "test": 13
+    },
+    "WEEK": {
+      "train": 14,
+      "val": 4,
+      "test": 13
+    },
+    "WELCOME": {
+      "train": 29,
+      "val": 8,
+      "test": 25
+    },
+    "WHAT": {
+      "train": 31,
+      "val": 7,
+      "test": 25
+    },
+    "WHEN": {
+      "train": 14,
+      "val": 4,
+      "test": 13
+    },
+    "WHERE": {
+      "train": 14,
+      "val": 4,
+      "test": 13
+    },
+    "WHICH": {
+      "train": 14,
+      "val": 4,
+      "test": 14
+    },
+    "WHO": {
+      "train": 14,
+      "val": 4,
+      "test": 14
+    },
+    "WHY": {
+      "train": 14,
+      "val": 4,
+      "test": 14
+    },
+    "WITH": {
+      "train": 15,
+      "val": 3,
+      "test": 12
+    },
+    "WITHOUT": {
+      "train": 15,
+      "val": 3,
+      "test": 12
+    },
+    "WOMAN": {
+      "train": 28,
+      "val": 9,
+      "test": 25
+    },
+    "WORK": {
+      "train": 14,
+      "val": 3,
+      "test": 15
+    },
+    "WORRIED": {
+      "train": 12,
+      "val": 5,
+      "test": 12
+    },
+    "WRITE": {
+      "train": 16,
+      "val": 3,
+      "test": 12
+    },
+    "WRONG": {
+      "train": 13,
+      "val": 5,
+      "test": 12
+    },
+    "YEAR": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "YES": {
+      "train": 15,
+      "val": 5,
+      "test": 10
+    },
+    "YESTERDAY": {
+      "train": 16,
+      "val": 3,
+      "test": 11
+    },
+    "YOU": {
+      "train": 15,
+      "val": 4,
+      "test": 12
+    },
+    "YOUNG": {
+      "train": 15,
+      "val": 4,
+      "test": 11
+    },
+    "YOUR": {
+      "train": 16,
+      "val": 4,
+      "test": 11
+    }
+  }
+}

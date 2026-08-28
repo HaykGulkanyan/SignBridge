@@ -1,0 +1,28 @@
+# SignBridge pinned requirements — Python 3.12 on Windows 11.
+#
+# IMPORTANT — two-step install (see README):
+#   1) pip install -r requirements.txt
+#   2) pip install torch --index-url https://download.pytorch.org/whl/cu128
+# torch is deliberately NOT listed here: the default PyPI build lacks kernels for
+# the RTX 5060 (Blackwell, sm_120); it must come from the cu128 index.
+#
+# Version notes:
+# - mediapipe 0.10.21 is the newest release that still ships the Holistic
+#   solution and has Python 3.12 Windows wheels.
+# - mediapipe requires protobuf >=4.25.3,<5 and works with numpy 1.26.x
+#   (numpy 2.x breaks mediapipe 0.10.x on Windows).
+numpy==1.26.4
+protobuf==4.25.8
+mediapipe==0.10.21
+opencv-python==4.10.0.84
+pandas==2.2.3
+PyYAML==6.0.2
+tqdm==4.67.1
+matplotlib==3.9.4
+tensorboard==2.18.0
+openai==1.61.0
+onnx==1.17.0
+onnxscript==0.7.1
+onnxruntime==1.20.1
+pyttsx3==2.98
+pytest==8.3.4

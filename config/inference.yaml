@@ -1,0 +1,56 @@
+# All real-time inference thresholds. Every number the emission logic, motion
+# gate, and LLM module use lives here — no code edits needed to tune behavior.
+
+model:
+  # Pinned to the 171-class model (the active default). "auto" would pick the
+  # newest export, which is NOT wanted while multiple models coexist.
+  # To run the 250-class model instead:  signbridge run --config config\inference_250.yaml
+  checkpoint: runs/20260723-1455/export/model_ts.pt
+  device: auto              # "auto" = cuda if available else cpu; or "cpu"/"cuda"
+
+camera:
+  index: 0                  # 0 = default webcam
+  width: 640
+  height: 480
+
+window:
+  # Classifier input window = train-time sequence_length frames; re-classified
+  # every classification_stride new frames. Lower = faster emission response;
+  # inference is ~2 ms/window, so stride 3 costs little even on CPU.
+  classification_stride: 3
+
+emission:
+  confidence_threshold: 0.7   # calibrated top-1 must exceed this...
+  consecutive_windows: 2      # ...for this many windows in a row to emit
+  suppress_repeat_s: 1.0      # same gloss can't re-emit within this many seconds
+
+motion_gate:
+  # energy = mean displacement of hand keypoints between consecutive frames
+  # (normalized units). Hysteresis: enter SIGNING above start_threshold; return
+  # to IDLE after energy stays below stop_threshold for n_idle_frames frames.
+  # Frames with no detected hands count as zero energy.
+  start_threshold: 0.015
+  stop_threshold: 0.008
+  n_idle_frames: 15
+
+utterance:
+  end_silence_s: 1.2        # this long without an emission ends the utterance
+
+demo:
+  # Demo mode: restrict recognition to the glosses in demo_vocab.yaml by
+  # masking the classifier's probabilities to that subset (renormalized).
+  # The model itself is unchanged — this only limits which classes can win.
+  enabled: false
+  vocab: config/demo_vocab.yaml
+
+llm:
+  enabled: true
+  model: gpt-4o-mini
+  timeout_s: 10.0
+  max_retries: 3            # network retries with exponential backoff
+  context_sentences: 6      # prior sentences fed back for context
+  confusions_path: reports/confusions.json
+  log_path: logs/llm_requests.jsonl
+
+tts:
+  rate: 175                 # pyttsx3 words per minute

@@ -1,0 +1,81 @@
+﻿# All model + training hyperparameters. Plain-language notes inline.
+# Nothing here requires a code edit to change.
+
+seed: 42                    # fixed random seed => reproducible runs
+
+data:
+  # Where filter_vocab.py wrote its outputs (relative to repo root).
+  selected_clips: data/selected_clips.csv
+  vocab_resolved: data/vocab_resolved.json
+  # Keypoint directory. "auto" = find the single data/keypoints-* folder whose
+  # manifest hash matches the current extraction config; or set an explicit path.
+  keypoints_dir: auto
+  # Phase 2: merged-corpora manifest (roles: train/val/test)
+  manifest: data/merged_manifest.csv
+  # Every clip is resampled (evenly-spaced frame picking / interpolation) to this
+  # many frames before entering the model. 24 measured slightly MORE accurate
+  # than 32 on the signer-disjoint test split (85.7% vs 84.8% top-1) and cuts
+  # the realtime window span 25% (~0.85s at 28fps) => snappier emissions.
+  # 32/48/64 remain drop-in alternatives.
+  sequence_length: 24
+  # DataLoader workers. On Windows each worker is a full new process, so keep it
+  # modest; 2 is safe with 16 GB RAM. 0 = load in the main process (slow, safest).
+  num_workers: 2
+  pin_memory: true
+
+model:
+  # "transformer" (primary) or "bilstm" (baseline).
+  arch: transformer
+  # Stage 6: auxiliary phonological-feature heads (training-only scaffolding).
+  multitask: true
+  aux_loss_weight: 0.2
+  transformer:
+    d_model: 256            # width of the internal feature vectors
+    nhead: 4                # attention heads (parallel "views" of the sequence)
+    num_layers: 4           # stacked encoder blocks
+    dim_feedforward: 512    # width of the per-token MLP inside each block
+    dropout: 0.2            # randomly zero activations in training => less overfit
+  bilstm:
+    hidden_size: 256
+    num_layers: 2
+    dropout: 0.2
+
+train:
+  batch_size: 64            # sized for 8 GB VRAM with AMP; auto-halved on OOM
+  max_epochs: 120
+  lr: 0.0003                # AdamW peak learning rate
+  weight_decay: 0.05
+  label_smoothing: 0.1      # softens the "one right answer" target; better calibration
+  warmup_epochs: 5          # LR ramps up first, then follows a cosine decay
+  early_stopping_patience: 15   # stop if val top-1 hasn't improved in this many epochs
+  amp: true                 # mixed precision (fp16 math where safe) => faster, less VRAM
+  grad_clip_norm: 1.0       # cap gradient size => stabler training
+  # If the rarest class has < balance_threshold * median samples, switch on
+  # class-balanced sampling so rare glosses are seen as often as common ones.
+  balance_threshold: 0.4
+  balance_mode: sampler     # "sampler" (weighted sampling) or "loss" (weighted CE)
+
+augment:                    # applied on-the-fly to TRAINING samples only
+  enabled: true
+  temporal_crop: 0.9        # keep a random 90%-length window of the clip
+  temporal_stretch: [0.8, 1.2]   # random speed-up / slow-down factor range
+  rotate_deg: 10.0          # random in-plane rotation, +/- degrees
+  scale: [0.9, 1.1]         # random zoom factor range
+  translate: 0.05           # random shift, fraction of normalized units
+  hflip_prob: 0.5           # mirror left/right and swap the two hands
+  landmark_dropout: 0.05    # probability of zeroing each landmark (sensor-noise sim)
+
+finetune:                   # used by finetune.py (personal recordings)
+  personal_weight: 3.0      # personal samples count this many times in the loss
+  head_only: false          # true = train only the final classification layer
+                            # (recommended for < ~10 samples per gloss)
+  epochs: 25
+  lr: 0.00005               # small LR: nudge the trained model, don't wreck it
+  personal_val_fraction: 0.2   # per-gloss holdout of personal samples for validation
+
+calibration:
+  # Temperature scaling: divide logits by a single learned T (fit on validation)
+  # so that "0.8 confidence" really means ~80% correct.
+  ece_bins: 15
+
+

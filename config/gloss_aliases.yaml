@@ -1,0 +1,49 @@
+# Manual alias map: TARGET vocab word -> list of ASL Citizen gloss names that are
+# true synonyms (different dataset name, same sign/meaning).
+#
+# RULES (enforced by scripts/filter_vocab.py):
+# - Every alias target on the right MUST be a gloss that actually appears in the
+#   ASL_Citizen split CSVs (numeric variant suffixes allowed). Invalid targets
+#   are reported as errors, never silently used.
+# - Run scripts/filter_vocab.py after editing; its coverage report validates
+#   every entry and lists remaining unmatched words.
+# - Quote any word YAML would read as a boolean ("FALSE", "TRUE", "YES", "NO").
+#
+# Entries below were confirmed by the user on 2026-07-23 from the candidates
+# surfaced in reports/vocab_coverage.md. Multi-sign merges (VIDEO<-FILM+MOVIE,
+# FOOD<-EAT1+EAT2, STORE<-SHOP1+SHOP2, SCHEDULE<-CALENDAR1+CALENDAR2) are under
+# per-class accuracy watch after retraining; drop any alias that hurts its class.
+aliases:
+  GOODBYE:
+    - BYE
+  WORRIED:
+    - WORRY
+  AFRAID:
+    - SCARED
+  STORE:
+    - SHOP1
+    - SHOP2
+  RECEIVE:
+    - GET
+  ONLINE:
+    - INTERNET
+  SCHEDULE:
+    - CALENDAR1
+    - CALENDAR2
+  FOOD:
+    - EAT1
+    - EAT2
+  VIDEO:
+    - FILM
+    - MOVIE1
+    - MOVIE2
+  MANAGER:
+    - BOSS
+  EMPLOYEE:
+    - STAFF
+  "FALSE":
+    - FAKE
+  MESSAGE:
+    - TEXT
+  TASK:
+    - DUTY

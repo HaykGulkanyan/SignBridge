@@ -1,0 +1,152 @@
+[
+  {
+    "gloss": "CREATE",
+    "samples": 11,
+    "top1": 0.2727272727272727
+  },
+  {
+    "gloss": "NEED",
+    "samples": 12,
+    "top1": 0.3333333333333333
+  },
+  {
+    "gloss": "GOOD",
+    "samples": 12,
+    "top1": 0.4166666666666667
+  },
+  {
+    "gloss": "SHOW",
+    "samples": 12,
+    "top1": 0.4166666666666667
+  },
+  {
+    "gloss": "ANSWER",
+    "samples": 12,
+    "top1": 0.5
+  },
+  {
+    "gloss": "BUY",
+    "samples": 11,
+    "top1": 0.5454545454545454
+  },
+  {
+    "gloss": "SHOULD",
+    "samples": 12,
+    "top1": 0.5833333333333334
+  },
+  {
+    "gloss": "MONEY",
+    "samples": 25,
+    "top1": 0.6
+  },
+  {
+    "gloss": "HOUR",
+    "samples": 13,
+    "top1": 0.6153846153846154
+  },
+  {
+    "gloss": "MAKE",
+    "samples": 13,
+    "top1": 0.6153846153846154
+  },
+  {
+    "gloss": "TODAY",
+    "samples": 11,
+    "top1": 0.6363636363636364
+  },
+  {
+    "gloss": "CHECK",
+    "samples": 12,
+    "top1": 0.6666666666666666
+  },
+  {
+    "gloss": "CONGRATULATIONS",
+    "samples": 12,
+    "top1": 0.6666666666666666
+  },
+  {
+    "gloss": "EXAMPLE",
+    "samples": 12,
+    "top1": 0.6666666666666666
+  },
+  {
+    "gloss": "MINUTE",
+    "samples": 12,
+    "top1": 0.6666666666666666
+  },
+  {
+    "gloss": "PROJECT",
+    "samples": 12,
+    "top1": 0.6666666666666666
+  },
+  {
+    "gloss": "SLEEP",
+    "samples": 12,
+    "top1": 0.6666666666666666
+  },
+  {
+    "gloss": "YOU",
+    "samples": 12,
+    "top1": 0.6666666666666666
+  },
+  {
+    "gloss": "THANK-YOU",
+    "samples": 10,
+    "top1": 0.7
+  },
+  {
+    "gloss": "VIDEO",
+    "samples": 38,
+    "top1": 0.7105263157894737
+  },
+  {
+    "gloss": "WOMAN",
+    "samples": 25,
+    "top1": 0.72
+  },
+  {
+    "gloss": "GO",
+    "samples": 13,
+    "top1": 0.7692307692307693
+  },
+  {
+    "gloss": "MUST",
+    "samples": 13,
+    "top1": 0.7692307692307693
+  },
+  {
+    "gloss": "POSSIBLE",
+    "samples": 13,
+    "top1": 0.7692307692307693
+  },
+  {
+    "gloss": "WAIT",
+    "samples": 13,
+    "top1": 0.7692307692307693
+  },
+  {
+    "gloss": "NIGHT",
+    "samples": 27,
+    "top1": 0.7777777777777778
+  },
+  {
+    "gloss": "CAN",
+    "samples": 23,
+    "top1": 0.782608695652174
+  },
+  {
+    "gloss": "FOUR",
+    "samples": 14,
+    "top1": 0.7857142857142857
+  },
+  {
+    "gloss": "WHO",
+    "samples": 14,
+    "top1": 0.7857142857142857
+  },
+  {
+    "gloss": "FILE",
+    "samples": 38,
+    "top1": 0.7894736842105263
+  }
+]

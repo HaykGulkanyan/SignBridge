@@ -1,0 +1,34 @@
+# Demo vocabulary: the subset of glosses active during live demos.
+# Realtime inference masks the classifier's probabilities to this subset
+# (config/inference.yaml -> demo.enabled), which removes 280+ never-demoed
+# classes from the softmax competition and makes emissions far more stable.
+#
+# Rules:
+# - Every word must be in the TRAINING vocabulary (checked at load time).
+# - Keep it 15-25 glosses; verify each is a high-accuracy class after every
+#   retrain (scripts\demo_eval.py prints per-gloss accuracy).
+# Swaps 2026-07-23 (weak classes out, measured on the 171-class run):
+#   THANK-YOU (60%) -> WELCOME (88%), GOOD (67%) -> BETTER (100%),
+#   BAD (67%) -> WRONG (100%). ME kept at 80% despite the threshold: it is the
+#   only first-person pronoun and demo sentences need it.
+demo_vocab:
+  - HELLO
+  - WELCOME
+  - PLEASE
+  - SORRY
+  - "YES"
+  - "NO"
+  - ME
+  - YOU
+  - HELP
+  - BETTER
+  - WRONG
+  - MEETING
+  - TOMORROW
+  - TODAY
+  - WORK
+  - WANT
+  - NEED
+  - GO
+  - COME
+  - UNDERSTAND

@@ -1,0 +1,720 @@
+{
+  "generated": "2026-07-24T22:45:10",
+  "source": "runs/20260723-1455/snapshot (Phase-2 regeneration)",
+  "training_vocab_size": 171,
+  "training_vocab": [
+    "AFRAID",
+    "AFTERNOON",
+    "AGAIN",
+    "ANGRY",
+    "ANSWER",
+    "ASK",
+    "BAD",
+    "BETTER",
+    "BRING",
+    "BUSY",
+    "BUY",
+    "CALL",
+    "CAN",
+    "CANNOT",
+    "CAR",
+    "CHANGE",
+    "CHECK",
+    "CHILD",
+    "CLIENT",
+    "CLOSE",
+    "COME",
+    "COMPUTER",
+    "CONFUSED",
+    "CONGRATULATIONS",
+    "CONTINUE",
+    "CREATE",
+    "DAY",
+    "DISCUSS",
+    "DOCTOR",
+    "DOCUMENT",
+    "DRINK",
+    "EASY",
+    "EMAIL",
+    "EMPLOYEE",
+    "EXAMPLE",
+    "EXCITED",
+    "FALSE",
+    "FAMILY",
+    "FAST",
+    "FILE",
+    "FIND",
+    "FINISH",
+    "FIRST",
+    "FOOD",
+    "FOUR",
+    "FREE",
+    "FRIEND",
+    "GIVE",
+    "GO",
+    "GOAL",
+    "GOOD",
+    "GOODBYE",
+    "HAPPY",
+    "HARD",
+    "HE",
+    "HELLO",
+    "HELP",
+    "HOME",
+    "HOSPITAL",
+    "HOUR",
+    "HOW",
+    "HUNDRED",
+    "IDEA",
+    "IMPORTANT",
+    "IMPOSSIBLE",
+    "INTRODUCE",
+    "KNOW",
+    "LAST",
+    "LEARN",
+    "LIKE",
+    "LISTEN",
+    "MAKE",
+    "MAN",
+    "MANAGER",
+    "MAYBE",
+    "ME",
+    "MEDICINE",
+    "MEET",
+    "MEETING",
+    "MESSAGE",
+    "MINUTE",
+    "MONEY",
+    "MONTH",
+    "MORNING",
+    "MOVE",
+    "MUST",
+    "MY",
+    "NAME",
+    "NEED",
+    "NEXT",
+    "NICE",
+    "NIGHT",
+    "NO",
+    "NOW",
+    "OFFICE",
+    "ONE",
+    "ONLINE",
+    "OPEN",
+    "OUR",
+    "PAY",
+    "PEOPLE",
+    "PERSON",
+    "PHONE",
+    "PLAN",
+    "PLEASE",
+    "POSSIBLE",
+    "PROBLEM",
+    "PROJECT",
+    "READ",
+    "READY",
+    "RECEIVE",
+    "REST",
+    "RESULT",
+    "RIGHT",
+    "ROOM",
+    "SAD",
+    "SCHEDULE",
+    "SELL",
+    "SEND",
+    "SHOULD",
+    "SHOW",
+    "SICK",
+    "SLEEP",
+    "SLOW",
+    "SMILE",
+    "SORRY",
+    "START",
+    "STOP",
+    "STORE",
+    "TAKE",
+    "TALK",
+    "TASK",
+    "TEACH",
+    "TEAM",
+    "TELL",
+    "THANK-YOU",
+    "THEY",
+    "THREE",
+    "TIME",
+    "TIRED",
+    "TODAY",
+    "TOMORROW",
+    "TRAVEL",
+    "TRUE",
+    "TRY",
+    "TWO",
+    "UNDERSTAND",
+    "USE",
+    "VIDEO",
+    "WAIT",
+    "WANT",
+    "WATER",
+    "WE",
+    "WEEK",
+    "WELCOME",
+    "WHAT",
+    "WHEN",
+    "WHERE",
+    "WHICH",
+    "WHO",
+    "WHY",
+    "WOMAN",
+    "WORK",
+    "WORRIED",
+    "WRITE",
+    "WRONG",
+    "YEAR",
+    "YES",
+    "YESTERDAY",
+    "YOU",
+    "YOUR"
+  ],
+  "variant_map": {
+    "AFRAID": [
+      "SCARED"
+    ],
+    "AFTERNOON": [
+      "AFTERNOON"
+    ],
+    "AGAIN": [
+      "AGAIN"
+    ],
+    "ANGRY": [
+      "ANGRY"
+    ],
+    "ANSWER": [
+      "ANSWER"
+    ],
+    "ASK": [
+      "ASK"
+    ],
+    "BAD": [
+      "BAD"
+    ],
+    "BETTER": [
+      "BETTER"
+    ],
+    "BRING": [
+      "BRING"
+    ],
+    "BUSY": [
+      "BUSY"
+    ],
+    "BUY": [
+      "BUY"
+    ],
+    "CALL": [
+      "CALL1",
+      "CALL2"
+    ],
+    "CAN": [
+      "CAN1",
+      "CAN2"
+    ],
+    "CANNOT": [
+      "CANNOT"
+    ],
+    "CAR": [
+      "CAR"
+    ],
+    "CHANGE": [
+      "CHANGE"
+    ],
+    "CHECK": [
+      "CHECK"
+    ],
+    "CHILD": [
+      "CHILD"
+    ],
+    "CLIENT": [
+      "CLIENT"
+    ],
+    "CLOSE": [
+      "CLOSE"
+    ],
+    "COME": [
+      "COME"
+    ],
+    "COMPUTER": [
+      "COMPUTER"
+    ],
+    "CONFUSED": [
+      "CONFUSED1",
+      "CONFUSED2"
+    ],
+    "CONGRATULATIONS": [
+      "CONGRATULATIONS"
+    ],
+    "CONTINUE": [
+      "CONTINUE"
+    ],
+    "CREATE": [
+      "CREATE"
+    ],
+    "DAY": [
+      "DAY"
+    ],
+    "DISCUSS": [
+      "DISCUSS"
+    ],
+    "DOCTOR": [
+      "DOCTOR1",
+      "DOCTOR2"
+    ],
+    "DOCUMENT": [
+      "DOCUMENT"
+    ],
+    "DRINK": [
+      "DRINK1",
+      "DRINK2"
+    ],
+    "EASY": [
+      "EASY"
+    ],
+    "EMAIL": [
+      "EMAIL"
+    ],
+    "EMPLOYEE": [
+      "STAFF"
+    ],
+    "EXAMPLE": [
+      "EXAMPLE"
+    ],
+    "EXCITED": [
+      "EXCITED"
+    ],
+    "FALSE": [
+      "FAKE"
+    ],
+    "FAMILY": [
+      "FAMILY"
+    ],
+    "FAST": [
+      "FAST"
+    ],
+    "FILE": [
+      "FILE1",
+      "FILE2",
+      "FILE3"
+    ],
+    "FIND": [
+      "FIND"
+    ],
+    "FINISH": [
+      "FINISH"
+    ],
+    "FIRST": [
+      "FIRST"
+    ],
+    "FOOD": [
+      "EAT1",
+      "EAT2"
+    ],
+    "FOUR": [
+      "FOUR"
+    ],
+    "FREE": [
+      "FREE"
+    ],
+    "FRIEND": [
+      "FRIEND"
+    ],
+    "GIVE": [
+      "GIVE"
+    ],
+    "GO": [
+      "GO"
+    ],
+    "GOAL": [
+      "GOAL"
+    ],
+    "GOOD": [
+      "GOOD"
+    ],
+    "GOODBYE": [
+      "BYE"
+    ],
+    "HAPPY": [
+      "HAPPY"
+    ],
+    "HARD": [
+      "HARD"
+    ],
+    "HE": [
+      "HE"
+    ],
+    "HELLO": [
+      "HELLO"
+    ],
+    "HELP": [
+      "HELP"
+    ],
+    "HOME": [
+      "HOME"
+    ],
+    "HOSPITAL": [
+      "HOSPITAL1",
+      "HOSPITAL2"
+    ],
+    "HOUR": [
+      "HOUR"
+    ],
+    "HOW": [
+      "HOW1",
+      "HOW2"
+    ],
+    "HUNDRED": [
+      "HUNDRED"
+    ],
+    "IDEA": [
+      "IDEA"
+    ],
+    "IMPORTANT": [
+      "IMPORTANT"
+    ],
+    "IMPOSSIBLE": [
+      "IMPOSSIBLE"
+    ],
+    "INTRODUCE": [
+      "INTRODUCE"
+    ],
+    "KNOW": [
+      "KNOW"
+    ],
+    "LAST": [
+      "LAST"
+    ],
+    "LEARN": [
+      "LEARN"
+    ],
+    "LIKE": [
+      "LIKE"
+    ],
+    "LISTEN": [
+      "LISTEN"
+    ],
+    "MAKE": [
+      "MAKE"
+    ],
+    "MAN": [
+      "MAN"
+    ],
+    "MANAGER": [
+      "BOSS"
+    ],
+    "MAYBE": [
+      "MAYBE"
+    ],
+    "ME": [
+      "ME"
+    ],
+    "MEDICINE": [
+      "MEDICINE"
+    ],
+    "MEET": [
+      "MEET"
+    ],
+    "MEETING": [
+      "MEETING"
+    ],
+    "MESSAGE": [
+      "TEXT"
+    ],
+    "MINUTE": [
+      "MINUTE"
+    ],
+    "MONEY": [
+      "MONEY1",
+      "MONEY2"
+    ],
+    "MONTH": [
+      "MONTH"
+    ],
+    "MORNING": [
+      "MORNING"
+    ],
+    "MOVE": [
+      "MOVE"
+    ],
+    "MUST": [
+      "MUST"
+    ],
+    "MY": [
+      "MY"
+    ],
+    "NAME": [
+      "NAME"
+    ],
+    "NEED": [
+      "NEED"
+    ],
+    "NEXT": [
+      "NEXT"
+    ],
+    "NICE": [
+      "NICE"
+    ],
+    "NIGHT": [
+      "NIGHT1",
+      "NIGHT2"
+    ],
+    "NO": [
+      "NO"
+    ],
+    "NOW": [
+      "NOW"
+    ],
+    "OFFICE": [
+      "OFFICE"
+    ],
+    "ONE": [
+      "ONE"
+    ],
+    "ONLINE": [
+      "INTERNET"
+    ],
+    "OPEN": [
+      "OPEN"
+    ],
+    "OUR": [
+      "OUR"
+    ],
+    "PAY": [
+      "PAY"
+    ],
+    "PEOPLE": [
+      "PEOPLE"
+    ],
+    "PERSON": [
+      "PERSON"
+    ],
+    "PHONE": [
+      "PHONE"
+    ],
+    "PLAN": [
+      "PLAN"
+    ],
+    "PLEASE": [
+      "PLEASE"
+    ],
+    "POSSIBLE": [
+      "POSSIBLE"
+    ],
+    "PROBLEM": [
+      "PROBLEM1",
+      "PROBLEM2"
+    ],
+    "PROJECT": [
+      "PROJECT"
+    ],
+    "READ": [
+      "READ"
+    ],
+    "READY": [
+      "READY"
+    ],
+    "RECEIVE": [
+      "GET"
+    ],
+    "REST": [
+      "REST"
+    ],
+    "RESULT": [
+      "RESULT"
+    ],
+    "RIGHT": [
+      "RIGHT1",
+      "RIGHT2",
+      "RIGHT3"
+    ],
+    "ROOM": [
+      "ROOM"
+    ],
+    "SAD": [
+      "SAD"
+    ],
+    "SCHEDULE": [
+      "CALENDAR1",
+      "CALENDAR2"
+    ],
+    "SELL": [
+      "SELL"
+    ],
+    "SEND": [
+      "SEND"
+    ],
+    "SHOULD": [
+      "SHOULD"
+    ],
+    "SHOW": [
+      "SHOW"
+    ],
+    "SICK": [
+      "SICK"
+    ],
+    "SLEEP": [
+      "SLEEP"
+    ],
+    "SLOW": [
+      "SLOW"
+    ],
+    "SMILE": [
+      "SMILE1",
+      "SMILE2"
+    ],
+    "SORRY": [
+      "SORRY"
+    ],
+    "START": [
+      "START"
+    ],
+    "STOP": [
+      "STOP"
+    ],
+    "STORE": [
+      "SHOP1",
+      "SHOP2"
+    ],
+    "TAKE": [
+      "TAKE"
+    ],
+    "TALK": [
+      "TALK1",
+      "TALK2"
+    ],
+    "TASK": [
+      "DUTY"
+    ],
+    "TEACH": [
+      "TEACH1",
+      "TEACH2"
+    ],
+    "TEAM": [
+      "TEAM"
+    ],
+    "TELL": [
+      "TELL"
+    ],
+    "THANK-YOU": [
+      "THANKYOU"
+    ],
+    "THEY": [
+      "THEY1",
+      "THEY2"
+    ],
+    "THREE": [
+      "THREE"
+    ],
+    "TIME": [
+      "TIME"
+    ],
+    "TIRED": [
+      "TIRED"
+    ],
+    "TODAY": [
+      "TODAY"
+    ],
+    "TOMORROW": [
+      "TOMORROW"
+    ],
+    "TRAVEL": [
+      "TRAVEL"
+    ],
+    "TRUE": [
+      "TRUE"
+    ],
+    "TRY": [
+      "TRY"
+    ],
+    "TWO": [
+      "TWO"
+    ],
+    "UNDERSTAND": [
+      "UNDERSTAND"
+    ],
+    "USE": [
+      "USE"
+    ],
+    "VIDEO": [
+      "FILM",
+      "MOVIE1",
+      "MOVIE2"
+    ],
+    "WAIT": [
+      "WAIT"
+    ],
+    "WANT": [
+      "WANT1",
+      "WANT2"
+    ],
+    "WATER": [
+      "WATER"
+    ],
+    "WE": [
+      "WE"
+    ],
+    "WEEK": [
+      "WEEK"
+    ],
+    "WELCOME": [
+      "WELCOME1",
+      "WELCOME2"
+    ],
+    "WHAT": [
+      "WHAT1",
+      "WHAT2"
+    ],
+    "WHEN": [
+      "WHEN"
+    ],
+    "WHERE": [
+      "WHERE"
+    ],
+    "WHICH": [
+      "WHICH"
+    ],
+    "WHO": [
+      "WHO"
+    ],
+    "WHY": [
+      "WHY"
+    ],
+    "WOMAN": [
+      "WOMAN1",
+      "WOMAN2"
+    ],
+    "WORK": [
+      "WORK"
+    ],
+    "WORRIED": [
+      "WORRY"
+    ],
+    "WRITE": [
+      "WRITE"
+    ],
+    "WRONG": [
+      "WRONG"
+    ],
+    "YEAR": [
+      "YEAR"
+    ],
+    "YES": [
+      "YES"
+    ],
+    "YESTERDAY": [
+      "YESTERDAY"
+    ],
+    "YOU": [
+      "YOU"
+    ],
+    "YOUR": [
+      "YOUR"
+    ]
+  }
+}

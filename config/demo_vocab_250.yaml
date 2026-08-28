@@ -1,0 +1,29 @@
+# Demo vocabulary for the 250-class model (runs/20260723-1806) ONLY.
+# The 171-class model's demo set stays in demo_vocab.yaml — do not merge.
+#
+# Every word verified >=84% per-class top-1 on the 250 model's test split,
+# except ME (70% unmasked): kept as the only first-person pronoun — demo
+# sentences need it, and demo masking lifts it further.
+# Swapped out (250-model accuracy): GO 23%, YES 44%, YOU 50%, NEED 50%,
+# TODAY 55%, COME 70%, SORRY 75%, PLEASE 77%, WANT 79%, UNDERSTAND 79%.
+demo_vocab:
+  - HELLO
+  - WELCOME
+  - ME
+  - WE
+  - "NO"
+  - KNOW
+  - HELP
+  - BETTER
+  - WRONG
+  - MEETING
+  - TOMORROW
+  - MORNING
+  - WORK
+  - FINISH
+  - READY
+  - IMPORTANT
+  - HOME
+  - DEAF
+  - INTERPRETER
+  - TEACH

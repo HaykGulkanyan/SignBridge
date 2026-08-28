@@ -1,0 +1,3097 @@
+{
+  "mode": "per-clip",
+  "n": 40,
+  "exact_gloss_recovery": 0.55,
+  "semantic_match": 0.525,
+  "target": 0.9,
+  "results": [
+    {
+      "intended": [
+        "ME",
+        "GO",
+        "MEETING",
+        "TOMORROW"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "ME",
+            0.9924963712692261
+          ],
+          [
+            "SORRY",
+            0.0043798042461276054
+          ],
+          [
+            "WE",
+            0.0006466326303780079
+          ]
+        ],
+        [
+          [
+            "FAST",
+            0.9241287708282471
+          ],
+          [
+            "TEACH",
+            0.009229956194758415
+          ],
+          [
+            "GO",
+            0.007987373508512974
+          ]
+        ],
+        [
+          [
+            "MEETING",
+            0.9967940449714661
+          ],
+          [
+            "MINUTE",
+            0.0002840787929017097
+          ],
+          [
+            "SMILE",
+            0.0001823396742111072
+          ]
+        ],
+        [
+          [
+            "TOMORROW",
+            0.9978671073913574
+          ],
+          [
+            "PHONE",
+            0.0003185163368470967
+          ],
+          [
+            "COME",
+            0.0002177397982450202
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "ME",
+        "FAST",
+        "MEETING",
+        "TOMORROW"
+      ],
+      "sentence": "I am fast for the meeting tomorrow.",
+      "exact": false,
+      "semantic": false,
+      "judge_reason": "The subject 'I' and the action 'am fast' do not match the intended meaning of 'ME GO' which indicates going to a meeting. The sentence changes the action and does not convey the intended meaning."
+    },
+    {
+      "intended": [
+        "YOU",
+        "NEED",
+        "HELP"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "YOU",
+            0.4833391308784485
+          ],
+          [
+            "TRUE",
+            0.2516250014305115
+          ],
+          [
+            "WHO",
+            0.2417420595884323
+          ]
+        ],
+        [
+          [
+            "NEED",
+            0.7019365429878235
+          ],
+          [
+            "SHOULD",
+            0.257024884223938
+          ],
+          [
+            "MUST",
+            0.021546930074691772
+          ]
+        ],
+        [
+          [
+            "HELP",
+            0.9763637781143188
+          ],
+          [
+            "HOW",
+            0.011663027107715607
+          ],
+          [
+            "EASY",
+            0.0013343521859496832
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "YOU",
+        "NEED",
+        "HELP"
+      ],
+      "sentence": "You need help.",
+      "exact": true,
+      "semantic": true,
+      "judge_reason": "The sentence accurately preserves the meaning of the intended gloss sequence."
+    },
+    {
+      "intended": [
+        "WE",
+        "DISCUSS",
+        "PROJECT",
+        "TODAY"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "WE",
+            0.9884772300720215
+          ],
+          [
+            "FALSE",
+            0.0046400888822972775
+          ],
+          [
+            "DAY",
+            0.0011029220186173916
+          ]
+        ],
+        [
+          [
+            "MONEY",
+            0.6905032992362976
+          ],
+          [
+            "BUY",
+            0.10061280429363251
+          ],
+          [
+            "DISCUSS",
+            0.04150959104299545
+          ]
+        ],
+        [
+          [
+            "SCHEDULE",
+            0.6485864520072937
+          ],
+          [
+            "PROJECT",
+            0.26718685030937195
+          ],
+          [
+            "CONFUSED",
+            0.0063979122787714005
+          ]
+        ],
+        [
+          [
+            "TODAY",
+            0.9928258657455444
+          ],
+          [
+            "NOW",
+            0.0029340486507862806
+          ],
+          [
+            "BUSY",
+            0.0001744528708513826
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "WE",
+        "MONEY",
+        "SCHEDULE",
+        "TODAY"
+      ],
+      "sentence": "We need to discuss the schedule today.",
+      "exact": false,
+      "semantic": false,
+      "judge_reason": "The sentence changes the subject from 'project' to 'schedule', which alters the meaning."
+    },
+    {
+      "intended": [
+        "ME",
+        "UNDERSTAND",
+        "NO"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "ME",
+            0.9924963712692261
+          ],
+          [
+            "SORRY",
+            0.0043798042461276054
+          ],
+          [
+            "WE",
+            0.0006466326303780079
+          ]
+        ],
+        [
+          [
+            "UNDERSTAND",
+            0.932426929473877
+          ],
+          [
+            "IDEA",
+            0.025376150384545326
+          ],
+          [
+            "PHONE",
+            0.017116213217377663
+          ]
+        ],
+        [
+          [
+            "NO",
+            0.8917325139045715
+          ],
+          [
+            "TALK",
+            0.051478710025548935
+          ],
+          [
+            "GOODBYE",
+            0.015845265239477158
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "ME",
+        "UNDERSTAND",
+        "NO"
+      ],
+      "sentence": "I understand no.",
+      "exact": true,
+      "semantic": true,
+      "judge_reason": "The sentence accurately conveys the intended meaning of the gloss sequence, indicating that the speaker does not understand."
+    },
+    {
+      "intended": [
+        "PLEASE",
+        "SLOW",
+        "AGAIN"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "PLEASE",
+            0.6087579727172852
+          ],
+          [
+            "MY",
+            0.3780311346054077
+          ],
+          [
+            "HAPPY",
+            0.007694236468523741
+          ]
+        ],
+        [
+          [
+            "SLOW",
+            0.998353123664856
+          ],
+          [
+            "HOME",
+            0.00011731498670997098
+          ],
+          [
+            "PAY",
+            0.00010622203990351409
+          ]
+        ],
+        [
+          [
+            "AGAIN",
+            0.9643471240997314
+          ],
+          [
+            "COME",
+            0.006567134987562895
+          ],
+          [
+            "IMPOSSIBLE",
+            0.003138722851872444
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "MY",
+        "SLOW",
+        "AGAIN"
+      ],
+      "sentence": "My slow again.",
+      "exact": false,
+      "semantic": false,
+      "judge_reason": "The subject 'My' is incorrect and changes the meaning; the intended gloss does not specify a subject."
+    },
+    {
+      "intended": [
+        "MEETING",
+        "START",
+        "NOW"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "MEETING",
+            0.9845647811889648
+          ],
+          [
+            "MINUTE",
+            0.002651788294315338
+          ],
+          [
+            "SMILE",
+            0.0012736833887174726
+          ]
+        ],
+        [
+          [
+            "START",
+            0.9791944622993469
+          ],
+          [
+            "MESSAGE",
+            0.004457620903849602
+          ],
+          [
+            "MONTH",
+            0.0037050533574074507
+          ]
+        ],
+        [
+          [
+            "TODAY",
+            0.9857782125473022
+          ],
+          [
+            "NOW",
+            0.008311687968671322
+          ],
+          [
+            "EASY",
+            0.00084773387061432
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "MEETING",
+        "START",
+        "TODAY"
+      ],
+      "sentence": "Start the meeting today.",
+      "exact": false,
+      "semantic": false,
+      "judge_reason": "The sentence changes the meaning by specifying 'today' instead of 'now', which alters the time reference."
+    },
+    {
+      "intended": [
+        "ME",
+        "BUSY",
+        "TODAY",
+        "SORRY"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "ME",
+            0.9674761891365051
+          ],
+          [
+            "WE",
+            0.025122271850705147
+          ],
+          [
+            "PLEASE",
+            0.0008844961412250996
+          ]
+        ],
+        [
+          [
+            "BUSY",
+            0.9914966821670532
+          ],
+          [
+            "DOCTOR",
+            0.0015652074944227934
+          ],
+          [
+            "VIDEO",
+            0.0012964393245056272
+          ]
+        ],
+        [
+          [
+            "TODAY",
+            0.9928258657455444
+          ],
+          [
+            "NOW",
+            0.0029340486507862806
+          ],
+          [
+            "BUSY",
+            0.0001744528708513826
+          ]
+        ],
+        [
+          [
+            "SORRY",
+            0.8399947285652161
+          ],
+          [
+            "ME",
+            0.14220866560935974
+          ],
+          [
+            "FAST",
+            0.0013902571517974138
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "ME",
+        "BUSY",
+        "TODAY",
+        "SORRY"
+      ],
+      "sentence": "I am busy today, sorry.",
+      "exact": true,
+      "semantic": true,
+      "judge_reason": "The sentence accurately conveys the meaning of the intended gloss sequence without changing any key elements."
+    },
+    {
+      "intended": [
+        "YOU",
+        "WANT",
+        "DRINK",
+        "WATER"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "WHO",
+            0.9683409333229065
+          ],
+          [
+            "TRUE",
+            0.023396793752908707
+          ],
+          [
+            "YOU",
+            0.0019479847978800535
+          ]
+        ],
+        [
+          [
+            "WHAT",
+            0.5019713640213013
+          ],
+          [
+            "CAR",
+            0.1657070517539978
+          ],
+          [
+            "WANT",
+            0.1445375680923462
+          ]
+        ],
+        [
+          [
+            "DRINK",
+            0.9894515872001648
+          ],
+          [
+            "YESTERDAY",
+            0.003402057336643338
+          ],
+          [
+            "LEARN",
+            0.0018664880190044641
+          ]
+        ],
+        [
+          [
+            "WATER",
+            0.974532961845398
+          ],
+          [
+            "TALK",
+            0.01262215618044138
+          ],
+          [
+            "FOOD",
+            0.0023320454638451338
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "WHO",
+        "WHAT",
+        "DRINK",
+        "WATER"
+      ],
+      "sentence": "Who wants to drink water?",
+      "exact": false,
+      "semantic": false,
+      "judge_reason": "The subject 'Who' changes the meaning from 'YOU' to an unspecified person, altering the intended meaning of the gloss sequence."
+    },
+    {
+      "intended": [
+        "ME",
+        "TIRED",
+        "NEED",
+        "REST"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "ME",
+            0.8443000912666321
+          ],
+          [
+            "SORRY",
+            0.1340322643518448
+          ],
+          [
+            "WE",
+            0.007029422093182802
+          ]
+        ],
+        [
+          [
+            "TIRED",
+            0.847042977809906
+          ],
+          [
+            "TODAY",
+            0.023982126265764236
+          ],
+          [
+            "WHICH",
+            0.013119532726705074
+          ]
+        ],
+        [
+          [
+            "NEED",
+            0.9617602825164795
+          ],
+          [
+            "MUST",
+            0.02369708940386772
+          ],
+          [
+            "YES",
+            0.00585529999807477
+          ]
+        ],
+        [
+          [
+            "REST",
+            0.9895064234733582
+          ],
+          [
+            "MY",
+            0.0016859695315361023
+          ],
+          [
+            "NIGHT",
+            0.0005926711019128561
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "ME",
+        "TIRED",
+        "NEED",
+        "REST"
+      ],
+      "sentence": "I am tired and need to rest.",
+      "exact": true,
+      "semantic": true,
+      "judge_reason": "The sentence accurately conveys the meaning of the intended gloss sequence, maintaining the subject (I), the state of being tired, and the need for rest without altering any meaning."
+    },
+    {
+      "intended": [
+        "WORK",
+        "FINISH",
+        "TOMORROW",
+        "MORNING"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "WORK",
+            0.9653514623641968
+          ],
+          [
+            "NIGHT",
+            0.012880138121545315
+          ],
+          [
+            "HOW",
+            0.0032032623421400785
+          ]
+        ],
+        [
+          [
+            "FINISH",
+            0.9714868068695068
+          ],
+          [
+            "SELL",
+            0.0164383165538311
+          ],
+          [
+            "ANGRY",
+            0.001195062417536974
+          ]
+        ],
+        [
+          [
+            "TOMORROW",
+            0.9984215497970581
+          ],
+          [
+            "PHONE",
+            0.00020219471480231732
+          ],
+          [
+            "YES",
+            0.0001350218808511272
+          ]
+        ],
+        [
+          [
+            "MORNING",
+            0.9965965151786804
+          ],
+          [
+            "SICK",
+            0.0008066705777309835
+          ],
+          [
+            "GOOD",
+            0.00015442565199919045
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "WORK",
+        "FINISH",
+        "TOMORROW",
+        "MORNING"
+      ],
+      "sentence": "I will work to finish tomorrow morning.",
+      "exact": true,
+      "semantic": false,
+      "judge_reason": "The sentence implies an intention to work in order to finish, which changes the meaning from simply stating that the work will finish tomorrow morning."
+    },
+    {
+      "intended": [
+        "ME",
+        "HAPPY",
+        "MEET",
+        "YOU"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "ME",
+            0.6543806195259094
+          ],
+          [
+            "SORRY",
+            0.321835994720459
+          ],
+          [
+            "HAPPY",
+            0.0016685168957337737
+          ]
+        ],
+        [
+          [
+            "HAPPY",
+            0.9957811832427979
+          ],
+          [
+            "PLEASE",
+            0.0008173534297384322
+          ],
+          [
+            "NEXT",
+            0.000343211751896888
+          ]
+        ],
+        [
+          [
+            "MEET",
+            0.9922968745231628
+          ],
+          [
+            "GOAL",
+            0.001091454178094864
+          ],
+          [
+            "FAST",
+            0.0008078838000074029
+          ]
+        ],
+        [
+          [
+            "YOU",
+            0.8993543386459351
+          ],
+          [
+            "WELCOME",
+            0.03824233636260033
+          ],
+          [
+            "CLIENT",
+            0.007274088449776173
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "ME",
+        "HAPPY",
+        "MEET",
+        "YOU"
+      ],
+      "sentence": "I am happy to meet you.",
+      "exact": true,
+      "semantic": true,
+      "judge_reason": "The sentence accurately conveys the meaning of the intended gloss sequence, expressing happiness about meeting the person."
+    },
+    {
+      "intended": [
+        "PROBLEM",
+        "HARD",
+        "NEED",
+        "HELP"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "PROBLEM",
+            0.9017753005027771
+          ],
+          [
+            "RESULT",
+            0.0171201229095459
+          ],
+          [
+            "EMAIL",
+            0.013030141592025757
+          ]
+        ],
+        [
+          [
+            "HARD",
+            0.9637048244476318
+          ],
+          [
+            "WATER",
+            0.009969656355679035
+          ],
+          [
+            "SLEEP",
+            0.0036112088710069656
+          ]
+        ],
+        [
+          [
+            "NEED",
+            0.6375361084938049
+          ],
+          [
+            "SHOULD",
+            0.3538956642150879
+          ],
+          [
+            "MUST",
+            0.001213442301377654
+          ]
+        ],
+        [
+          [
+            "HELP",
+            0.968244731426239
+          ],
+          [
+            "EASY",
+            0.0070089357905089855
+          ],
+          [
+            "HAPPY",
+            0.005033276509493589
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "PROBLEM",
+        "HARD",
+        "NEED",
+        "HELP"
+      ],
+      "sentence": "The problem is hard and I need help.",
+      "exact": true,
+      "semantic": true,
+      "judge_reason": "The sentence accurately conveys the meaning of the intended gloss sequence by stating that there is a problem that is hard and that help is needed."
+    },
+    {
+      "intended": [
+        "WE",
+        "TALK",
+        "PHONE",
+        "TOMORROW"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "WE",
+            0.995043158531189
+          ],
+          [
+            "ME",
+            0.0019139045616611838
+          ],
+          [
+            "PAY",
+            0.001200391328893602
+          ]
+        ],
+        [
+          [
+            "TALK",
+            0.9849178194999695
+          ],
+          [
+            "TAKE",
+            0.006707414984703064
+          ],
+          [
+            "YES",
+            0.003556890180334449
+          ]
+        ],
+        [
+          [
+            "PHONE",
+            0.9960403442382812
+          ],
+          [
+            "TOMORROW",
+            0.001099602086469531
+          ],
+          [
+            "COME",
+            0.0005436924984678626
+          ]
+        ],
+        [
+          [
+            "TOMORROW",
+            0.99839848279953
+          ],
+          [
+            "WOMAN",
+            0.00026437939959578216
+          ],
+          [
+            "PHONE",
+            0.0001686014875303954
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "WE",
+        "TALK",
+        "PHONE",
+        "TOMORROW"
+      ],
+      "sentence": "We talk on the phone tomorrow.",
+      "exact": true,
+      "semantic": true,
+      "judge_reason": "The sentence accurately conveys the intended meaning of the gloss sequence, maintaining the subject, action, object, and time."
+    },
+    {
+      "intended": [
+        "YOU",
+        "READ",
+        "DOCUMENT",
+        "NOW"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "YOU",
+            0.9754182696342468
+          ],
+          [
+            "SHOULD",
+            0.0024825872387737036
+          ],
+          [
+            "LIKE",
+            0.0023917413782328367
+          ]
+        ],
+        [
+          [
+            "READ",
+            0.9922071099281311
+          ],
+          [
+            "EXAMPLE",
+            0.0017446521669626236
+          ],
+          [
+            "GO",
+            0.0007990979356691241
+          ]
+        ],
+        [
+          [
+            "CONGRATULATIONS",
+            0.5821800827980042
+          ],
+          [
+            "VIDEO",
+            0.17691470682621002
+          ],
+          [
+            "HAPPY",
+            0.026532219722867012
+          ]
+        ],
+        [
+          [
+            "NOW",
+            0.964909553527832
+          ],
+          [
+            "TODAY",
+            0.012609402649104595
+          ],
+          [
+            "TEAM",
+            0.01011632289737463
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "YOU",
+        "READ",
+        "CONGRATULATIONS",
+        "NOW"
+      ],
+      "sentence": "You read congratulations now.",
+      "exact": false,
+      "semantic": false,
+      "judge_reason": "The subject 'YOU' and the time 'NOW' are preserved, but the action 'READ' and the object 'DOCUMENT' are changed to 'READ congratulations', which alters the meaning."
+    },
+    {
+      "intended": [
+        "ME",
+        "WRITE",
+        "EMAIL",
+        "TODAY"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "SORRY",
+            0.7662293910980225
+          ],
+          [
+            "ME",
+            0.22054845094680786
+          ],
+          [
+            "PHONE",
+            0.0014085328439250588
+          ]
+        ],
+        [
+          [
+            "WRITE",
+            0.9930221438407898
+          ],
+          [
+            "CHECK",
+            0.001520673162303865
+          ],
+          [
+            "ONLINE",
+            0.0005638389266096056
+          ]
+        ],
+        [
+          [
+            "EMAIL",
+            0.9856298565864563
+          ],
+          [
+            "PROBLEM",
+            0.0031032308470457792
+          ],
+          [
+            "RESULT",
+            0.0014543363358825445
+          ]
+        ],
+        [
+          [
+            "TODAY",
+            0.991425633430481
+          ],
+          [
+            "NOW",
+            0.002698134630918503
+          ],
+          [
+            "CAN",
+            0.0012377696111798286
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "SORRY",
+        "WRITE",
+        "EMAIL",
+        "TODAY"
+      ],
+      "sentence": "Sorry, I will write an email today.",
+      "exact": false,
+      "semantic": true,
+      "judge_reason": "The sentence accurately conveys the intended meaning of writing an email today, with the correct subject and action."
+    },
+    {
+      "intended": [
+        "TEAM",
+        "MEETING",
+        "MORNING",
+        "IMPORTANT"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "TEAM",
+            0.9973734617233276
+          ],
+          [
+            "CAR",
+            0.0001717141567496583
+          ],
+          [
+            "FAST",
+            0.0001459174236515537
+          ]
+        ],
+        [
+          [
+            "MEETING",
+            0.9898968935012817
+          ],
+          [
+            "MOVE",
+            0.001065957942046225
+          ],
+          [
+            "CLIENT",
+            0.001029951381497085
+          ]
+        ],
+        [
+          [
+            "MORNING",
+            0.9849435091018677
+          ],
+          [
+            "STOP",
+            0.002799481386318803
+          ],
+          [
+            "SICK",
+            0.0009342067060060799
+          ]
+        ],
+        [
+          [
+            "IMPORTANT",
+            0.9981791973114014
+          ],
+          [
+            "FIND",
+            0.0002475087239872664
+          ],
+          [
+            "FREE",
+            6.766434671590105e-05
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "TEAM",
+        "MEETING",
+        "MORNING",
+        "IMPORTANT"
+      ],
+      "sentence": "The team meeting is important in the morning.",
+      "exact": true,
+      "semantic": true,
+      "judge_reason": "The sentence conveys the same meaning as the intended gloss sequence, indicating that the team meeting is important and occurs in the morning."
+    },
+    {
+      "intended": [
+        "ME",
+        "KNOW",
+        "ANSWER",
+        "YES"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "ME",
+            0.9674761891365051
+          ],
+          [
+            "WE",
+            0.025122271850705147
+          ],
+          [
+            "PLEASE",
+            0.0008844961412250996
+          ]
+        ],
+        [
+          [
+            "KNOW",
+            0.9956685304641724
+          ],
+          [
+            "HELLO",
+            0.0011006287531927228
+          ],
+          [
+            "MAN",
+            0.0005713044665753841
+          ]
+        ],
+        [
+          [
+            "GO",
+            0.9422203898429871
+          ],
+          [
+            "ANSWER",
+            0.019817473366856575
+          ],
+          [
+            "CLOSE",
+            0.003914229571819305
+          ]
+        ],
+        [
+          [
+            "YES",
+            0.9855561852455139
+          ],
+          [
+            "NEED",
+            0.006277407053858042
+          ],
+          [
+            "CHILD",
+            0.00458797812461853
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "ME",
+        "KNOW",
+        "GO",
+        "YES"
+      ],
+      "sentence": "I know, yes.",
+      "exact": false,
+      "semantic": true,
+      "judge_reason": "The sentence accurately conveys the meaning of the intended gloss sequence, indicating that the speaker knows the answer and affirms it with 'yes'."
+    },
+    {
+      "intended": [
+        "CHANGE",
+        "PLAN",
+        "NOW",
+        "IMPORTANT"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "CHANGE",
+            0.9368434548377991
+          ],
+          [
+            "CONGRATULATIONS",
+            0.010125771164894104
+          ],
+          [
+            "CREATE",
+            0.007563848048448563
+          ]
+        ],
+        [
+          [
+            "PLAN",
+            0.9963569045066833
+          ],
+          [
+            "MOVE",
+            0.0009094506967812777
+          ],
+          [
+            "CLOSE",
+            0.00019173235341440886
+          ]
+        ],
+        [
+          [
+            "NOW",
+            0.945482075214386
+          ],
+          [
+            "TODAY",
+            0.04454876482486725
+          ],
+          [
+            "WHAT",
+            0.001131742144934833
+          ]
+        ],
+        [
+          [
+            "IMPORTANT",
+            0.9933868050575256
+          ],
+          [
+            "FIND",
+            0.0029296274296939373
+          ],
+          [
+            "ONLINE",
+            0.0004231129714753479
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "CHANGE",
+        "PLAN",
+        "NOW",
+        "IMPORTANT"
+      ],
+      "sentence": "I need to change the plan now because it is important.",
+      "exact": true,
+      "semantic": true,
+      "judge_reason": "The sentence conveys the same meaning as the intended gloss sequence, emphasizing the need to change the plan immediately due to its importance."
+    },
+    {
+      "intended": [
+        "ME",
+        "GO",
+        "HOME",
+        "NIGHT"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "ME",
+            0.9980520009994507
+          ],
+          [
+            "WE",
+            0.000272496574325487
+          ],
+          [
+            "PLEASE",
+            9.381536801811308e-05
+          ]
+        ],
+        [
+          [
+            "GO",
+            0.938140332698822
+          ],
+          [
+            "MONTH",
+            0.009048576466739178
+          ],
+          [
+            "ANSWER",
+            0.008250923827290535
+          ]
+        ],
+        [
+          [
+            "HOME",
+            0.8307287096977234
+          ],
+          [
+            "FOOD",
+            0.07375724613666534
+          ],
+          [
+            "MONEY",
+            0.038853347301483154
+          ]
+        ],
+        [
+          [
+            "NIGHT",
+            0.8915016651153564
+          ],
+          [
+            "WOMAN",
+            0.018604399636387825
+          ],
+          [
+            "NEXT",
+            0.007072381675243378
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "ME",
+        "GO",
+        "HOME",
+        "NIGHT"
+      ],
+      "sentence": "I will go home tonight.",
+      "exact": true,
+      "semantic": true,
+      "judge_reason": "The sentence accurately conveys the intended meaning of going home at night, with the correct subject and action."
+    },
+    {
+      "intended": [
+        "DOCTOR",
+        "HELP",
+        "ME",
+        "TODAY"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "DOCTOR",
+            0.940341591835022
+          ],
+          [
+            "DISCUSS",
+            0.013466733507812023
+          ],
+          [
+            "IMPOSSIBLE",
+            0.012940799817442894
+          ]
+        ],
+        [
+          [
+            "HELP",
+            0.9969545602798462
+          ],
+          [
+            "HAPPY",
+            0.0004024879017379135
+          ],
+          [
+            "WRONG",
+            0.0003800168342422694
+          ]
+        ],
+        [
+          [
+            "SORRY",
+            0.7662293910980225
+          ],
+          [
+            "ME",
+            0.22054845094680786
+          ],
+          [
+            "PHONE",
+            0.0014085328439250588
+          ]
+        ],
+        [
+          [
+            "TODAY",
+            0.5126627683639526
+          ],
+          [
+            "ANGRY",
+            0.20869019627571106
+          ],
+          [
+            "NOW",
+            0.14754974842071533
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "DOCTOR",
+        "HELP",
+        "SORRY",
+        "TODAY"
+      ],
+      "sentence": "I am sorry, I need help from the doctor today.",
+      "exact": false,
+      "semantic": false,
+      "judge_reason": "The subject 'I' and the phrase 'I need help from the doctor' imply a request for help rather than a direct request to the doctor for help, which changes the meaning."
+    },
+    {
+      "intended": [
+        "ME",
+        "WANT",
+        "LEARN",
+        "NOW"
+      ],
+      "substitutions": {
+        "MORE": "NOW"
+      },
+      "emitted_positions": [
+        [
+          [
+            "ME",
+            0.6543806195259094
+          ],
+          [
+            "SORRY",
+            0.321835994720459
+          ],
+          [
+            "HAPPY",
+            0.0016685168957337737
+          ]
+        ],
+        [
+          [
+            "WANT",
+            0.9900280833244324
+          ],
+          [
+            "WAIT",
+            0.0009640755015425384
+          ],
+          [
+            "MONEY",
+            0.0007025757804512978
+          ]
+        ],
+        [
+          [
+            "LEARN",
+            0.9840064644813538
+          ],
+          [
+            "MORNING",
+            0.002608614508062601
+          ],
+          [
+            "STOP",
+            0.0012584433425217867
+          ]
+        ],
+        [
+          [
+            "NOW",
+            0.9967166781425476
+          ],
+          [
+            "TODAY",
+            0.0012231445871293545
+          ],
+          [
+            "TEAM",
+            0.0005104692536406219
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "SORRY",
+        "WANT",
+        "LEARN",
+        "NOW"
+      ],
+      "sentence": "Sorry, I want to learn now.",
+      "exact": false,
+      "semantic": true,
+      "judge_reason": "The sentence accurately conveys the meaning of the intended gloss sequence, expressing a desire to learn at the present time."
+    },
+    {
+      "intended": [
+        "WE",
+        "START",
+        "PROJECT",
+        "NEXT",
+        "WEEK"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "WE",
+            0.5707915425300598
+          ],
+          [
+            "COME",
+            0.3577827215194702
+          ],
+          [
+            "FALSE",
+            0.025493768975138664
+          ]
+        ],
+        [
+          [
+            "START",
+            0.5742557048797607
+          ],
+          [
+            "FILE",
+            0.1556081622838974
+          ],
+          [
+            "PROBLEM",
+            0.08635175973176956
+          ]
+        ],
+        [
+          [
+            "NEXT",
+            0.33209100365638733
+          ],
+          [
+            "LEARN",
+            0.13288530707359314
+          ],
+          [
+            "PROJECT",
+            0.07295346260070801
+          ]
+        ],
+        [
+          [
+            "NEXT",
+            0.9850677251815796
+          ],
+          [
+            "NIGHT",
+            0.0015205322997644544
+          ],
+          [
+            "HOME",
+            0.0013930450659245253
+          ]
+        ],
+        [
+          [
+            "WEEK",
+            0.9847429990768433
+          ],
+          [
+            "WRITE",
+            0.003673514584079385
+          ],
+          [
+            "MINUTE",
+            0.0023447873536497355
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "WE",
+        "START",
+        "NEXT",
+        "NIGHT",
+        "WEEK"
+      ],
+      "sentence": "We start next night this week.",
+      "exact": false,
+      "semantic": false,
+      "judge_reason": "The sentence changes 'next week' to 'next night this week', altering the time reference."
+    },
+    {
+      "intended": [
+        "YOU",
+        "COME",
+        "OFFICE",
+        "TOMORROW"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "YOU",
+            0.6901559829711914
+          ],
+          [
+            "WHO",
+            0.29457157850265503
+          ],
+          [
+            "TRUE",
+            0.0028525134548544884
+          ]
+        ],
+        [
+          [
+            "COME",
+            0.6038513779640198
+          ],
+          [
+            "HAPPY",
+            0.20951400697231293
+          ],
+          [
+            "FILE",
+            0.08794024586677551
+          ]
+        ],
+        [
+          [
+            "OFFICE",
+            0.9972110390663147
+          ],
+          [
+            "ROOM",
+            0.0004538601206149906
+          ],
+          [
+            "MEETING",
+            0.00019144431280437857
+          ]
+        ],
+        [
+          [
+            "TOMORROW",
+            0.9652226567268372
+          ],
+          [
+            "SORRY",
+            0.0043581570498645306
+          ],
+          [
+            "OUR",
+            0.004170371685177088
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "YOU",
+        "COME",
+        "OFFICE",
+        "TOMORROW"
+      ],
+      "sentence": "You come to the office tomorrow.",
+      "exact": true,
+      "semantic": true,
+      "judge_reason": "The sentence accurately preserves the meaning of the intended gloss sequence, including the subject, action, object, and time."
+    },
+    {
+      "intended": [
+        "ME",
+        "SICK",
+        "THEY",
+        "HOME"
+      ],
+      "substitutions": {
+        "STAY": "THEY"
+      },
+      "emitted_positions": [
+        [
+          [
+            "ME",
+            0.6474988460540771
+          ],
+          [
+            "NEED",
+            0.30264219641685486
+          ],
+          [
+            "SHOULD",
+            0.026065872982144356
+          ]
+        ],
+        [
+          [
+            "SICK",
+            0.9967918992042542
+          ],
+          [
+            "MORNING",
+            0.00037384364986792207
+          ],
+          [
+            "LEARN",
+            0.0002890494652092457
+          ]
+        ],
+        [
+          [
+            "THEY",
+            0.9879823327064514
+          ],
+          [
+            "ROOM",
+            0.0017324016662314534
+          ],
+          [
+            "BETTER",
+            0.0011322249192744493
+          ]
+        ],
+        [
+          [
+            "HOME",
+            0.9920156002044678
+          ],
+          [
+            "KNOW",
+            0.003834496019408107
+          ],
+          [
+            "FOOD",
+            0.0012995812576264143
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "ME",
+        "SICK",
+        "THEY",
+        "HOME"
+      ],
+      "sentence": "I am sick at home.",
+      "exact": true,
+      "semantic": true,
+      "judge_reason": "The sentence accurately conveys the meaning of the intended gloss sequence, indicating that the speaker is sick and at home."
+    },
+    {
+      "intended": [
+        "TIME",
+        "MEETING",
+        "CHANGE",
+        "AGAIN"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "TIME",
+            0.7723933458328247
+          ],
+          [
+            "YEAR",
+            0.06283284723758698
+          ],
+          [
+            "DISCUSS",
+            0.06267379969358444
+          ]
+        ],
+        [
+          [
+            "MEETING",
+            0.9951772689819336
+          ],
+          [
+            "OFFICE",
+            0.0005068668397143483
+          ],
+          [
+            "IMPOSSIBLE",
+            0.00028320073033683
+          ]
+        ],
+        [
+          [
+            "CHANGE",
+            0.7258608937263489
+          ],
+          [
+            "TEAM",
+            0.16924922168254852
+          ],
+          [
+            "HOW",
+            0.02887669950723648
+          ]
+        ],
+        [
+          [
+            "AGAIN",
+            0.7554503083229065
+          ],
+          [
+            "MONEY",
+            0.1735238879919052
+          ],
+          [
+            "WAIT",
+            0.010235996916890144
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "TIME",
+        "MEETING",
+        "CHANGE",
+        "AGAIN"
+      ],
+      "sentence": "I will change the meeting time again.",
+      "exact": true,
+      "semantic": true,
+      "judge_reason": "The sentence accurately conveys the intended meaning of changing the meeting time again."
+    },
+    {
+      "intended": [
+        "ME",
+        "TRY",
+        "FIND",
+        "MORNING",
+        "NOW"
+      ],
+      "substitutions": {
+        "SOLUTION": "MORNING"
+      },
+      "emitted_positions": [
+        [
+          [
+            "ME",
+            0.9843367338180542
+          ],
+          [
+            "SORRY",
+            0.011957637965679169
+          ],
+          [
+            "FAST",
+            0.0002578611602075398
+          ]
+        ],
+        [
+          [
+            "TRY",
+            0.9136651158332825
+          ],
+          [
+            "FAST",
+            0.02271907776594162
+          ],
+          [
+            "CAR",
+            0.01414964348077774
+          ]
+        ],
+        [
+          [
+            "FIND",
+            0.579416811466217
+          ],
+          [
+            "HUNDRED",
+            0.26563596725463867
+          ],
+          [
+            "SEND",
+            0.026842687278985977
+          ]
+        ],
+        [
+          [
+            "MORNING",
+            0.9965965151786804
+          ],
+          [
+            "SICK",
+            0.0008066705777309835
+          ],
+          [
+            "GOOD",
+            0.00015442565199919045
+          ]
+        ],
+        [
+          [
+            "NOW",
+            0.9970830082893372
+          ],
+          [
+            "TEAM",
+            0.0007185596623457968
+          ],
+          [
+            "TODAY",
+            0.000595959136262536
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "ME",
+        "TRY",
+        "FIND",
+        "MORNING",
+        "NOW"
+      ],
+      "sentence": "I try to find in the morning now.",
+      "exact": true,
+      "semantic": false,
+      "judge_reason": "The sentence adds 'to' which changes the meaning of the action from a direct attempt to find to an infinitive form, and it also implies a specific time ('in the morning') rather than just 'morning'."
+    },
+    {
+      "intended": [
+        "GOOD",
+        "IDEA",
+        "THANK-YOU"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "GOOD",
+            0.9349697232246399
+          ],
+          [
+            "THANK-YOU",
+            0.06133531406521797
+          ],
+          [
+            "FILE",
+            0.00039352598832920194
+          ]
+        ],
+        [
+          [
+            "IDEA",
+            0.8740554451942444
+          ],
+          [
+            "CALL",
+            0.11568354070186615
+          ],
+          [
+            "YESTERDAY",
+            0.0019218382658436894
+          ]
+        ],
+        [
+          [
+            "THANK-YOU",
+            0.8208789825439453
+          ],
+          [
+            "GOOD",
+            0.1763751059770584
+          ],
+          [
+            "WRONG",
+            0.00029164308216422796
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "GOOD",
+        "IDEA",
+        "THANK-YOU"
+      ],
+      "sentence": "Good idea, thank you.",
+      "exact": true,
+      "semantic": true,
+      "judge_reason": "The sentence accurately preserves the meaning of the intended gloss sequence by expressing gratitude for a good idea."
+    },
+    {
+      "intended": [
+        "WE",
+        "NEED",
+        "HE",
+        "TIME",
+        "PLEASE"
+      ],
+      "substitutions": {
+        "MORE": "HE"
+      },
+      "emitted_positions": [
+        [
+          [
+            "WE",
+            0.9949846267700195
+          ],
+          [
+            "ME",
+            0.0013047667453065515
+          ],
+          [
+            "PAY",
+            0.00048431940376758575
+          ]
+        ],
+        [
+          [
+            "NEED",
+            0.70097416639328
+          ],
+          [
+            "MUST",
+            0.15448810160160065
+          ],
+          [
+            "SHOULD",
+            0.13599856197834015
+          ]
+        ],
+        [
+          [
+            "HE",
+            0.9918416738510132
+          ],
+          [
+            "THEY",
+            0.005076494999229908
+          ],
+          [
+            "WHAT",
+            0.00026497984072193503
+          ]
+        ],
+        [
+          [
+            "TIME",
+            0.998113751411438
+          ],
+          [
+            "PAY",
+            0.0003023695608135313
+          ],
+          [
+            "TASK",
+            0.0002618138096295297
+          ]
+        ],
+        [
+          [
+            "PLEASE",
+            0.9382966756820679
+          ],
+          [
+            "MY",
+            0.056330449879169464
+          ],
+          [
+            "COME",
+            0.0005914148641750216
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "WE",
+        "NEED",
+        "HE",
+        "TIME",
+        "PLEASE"
+      ],
+      "sentence": "We need him to please change the time.",
+      "exact": true,
+      "semantic": false,
+      "judge_reason": "The subject 'WE' is changed to 'him', altering the meaning of who needs the time changed."
+    },
+    {
+      "intended": [
+        "YOU",
+        "TEACH",
+        "ME",
+        "TOMORROW"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "YOU",
+            0.995930016040802
+          ],
+          [
+            "SHOULD",
+            0.0014426796697080135
+          ],
+          [
+            "STOP",
+            0.00021683269005734473
+          ]
+        ],
+        [
+          [
+            "TEACH",
+            0.9923017024993896
+          ],
+          [
+            "WORRIED",
+            0.0007180049433372915
+          ],
+          [
+            "NIGHT",
+            0.0004301754233893007
+          ]
+        ],
+        [
+          [
+            "SORRY",
+            0.7662293910980225
+          ],
+          [
+            "ME",
+            0.22054845094680786
+          ],
+          [
+            "PHONE",
+            0.0014085328439250588
+          ]
+        ],
+        [
+          [
+            "TOMORROW",
+            0.9652226567268372
+          ],
+          [
+            "SORRY",
+            0.0043581570498645306
+          ],
+          [
+            "OUR",
+            0.004170371685177088
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "YOU",
+        "TEACH",
+        "SORRY",
+        "TOMORROW"
+      ],
+      "sentence": "You teach sorry tomorrow.",
+      "exact": false,
+      "semantic": false,
+      "judge_reason": "The sentence changes the meaning by adding 'sorry', which alters the intended message of teaching."
+    },
+    {
+      "intended": [
+        "ME",
+        "BUY",
+        "CAR",
+        "NEXT",
+        "MONTH"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "ME",
+            0.9980520009994507
+          ],
+          [
+            "WE",
+            0.000272496574325487
+          ],
+          [
+            "PLEASE",
+            9.381536801811308e-05
+          ]
+        ],
+        [
+          [
+            "BUY",
+            0.9522217512130737
+          ],
+          [
+            "NICE",
+            0.040770646184682846
+          ],
+          [
+            "STORE",
+            0.0021112665999680758
+          ]
+        ],
+        [
+          [
+            "CAR",
+            0.9954895377159119
+          ],
+          [
+            "FAST",
+            0.0011228114599362016
+          ],
+          [
+            "WHICH",
+            0.00039350861334241927
+          ]
+        ],
+        [
+          [
+            "NEXT",
+            0.9602265357971191
+          ],
+          [
+            "EASY",
+            0.03498275205492973
+          ],
+          [
+            "ROOM",
+            0.00024248995759990066
+          ]
+        ],
+        [
+          [
+            "MONTH",
+            0.9402356147766113
+          ],
+          [
+            "WHEN",
+            0.019878294318914413
+          ],
+          [
+            "ANSWER",
+            0.011632319539785385
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "ME",
+        "BUY",
+        "CAR",
+        "NEXT",
+        "MONTH"
+      ],
+      "sentence": "I will buy a car next month.",
+      "exact": true,
+      "semantic": true,
+      "judge_reason": "The sentence accurately conveys the intended meaning of the gloss sequence, indicating that the speaker (I) will buy a car in the next month."
+    },
+    {
+      "intended": [
+        "FAMILY",
+        "COME",
+        "HOME",
+        "WEEK"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "MEETING",
+            0.3259736895561218
+          ],
+          [
+            "FAMILY",
+            0.3031657338142395
+          ],
+          [
+            "IMPOSSIBLE",
+            0.08187505602836609
+          ]
+        ],
+        [
+          [
+            "COME",
+            0.960302472114563
+          ],
+          [
+            "ROOM",
+            0.018288539722561836
+          ],
+          [
+            "BETTER",
+            0.007750137709081173
+          ]
+        ],
+        [
+          [
+            "HOME",
+            0.9921808242797852
+          ],
+          [
+            "RIGHT",
+            0.0010417746379971504
+          ],
+          [
+            "FOOD",
+            0.0005475656944327056
+          ]
+        ],
+        [
+          [
+            "WEEK",
+            0.28277114033699036
+          ],
+          [
+            "DISCUSS",
+            0.12721405923366547
+          ],
+          [
+            "SHOW",
+            0.1022067591547966
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "MEETING",
+        "COME",
+        "HOME",
+        "SHOW"
+      ],
+      "sentence": "I will come home to show the meeting.",
+      "exact": false,
+      "semantic": false,
+      "judge_reason": "The sentence changes the meaning by introducing 'show the meeting,' which is not present in the intended gloss sequence. The gloss indicates a family coming home during a week, which is not conveyed in the sentence."
+    },
+    {
+      "intended": [
+        "WORK",
+        "HARD",
+        "RESULT",
+        "GOOD"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "WE",
+            0.45376768708229065
+          ],
+          [
+            "WORK",
+            0.3418138921260834
+          ],
+          [
+            "SLOW",
+            0.038327544927597046
+          ]
+        ],
+        [
+          [
+            "HARD",
+            0.9767214059829712
+          ],
+          [
+            "MINUTE",
+            0.004084361717104912
+          ],
+          [
+            "CHANGE",
+            0.0017615430988371372
+          ]
+        ],
+        [
+          [
+            "RESULT",
+            0.965551495552063
+          ],
+          [
+            "PROBLEM",
+            0.009154468774795532
+          ],
+          [
+            "CALL",
+            0.008135202340781689
+          ]
+        ],
+        [
+          [
+            "GOOD",
+            0.9344664216041565
+          ],
+          [
+            "THANK-YOU",
+            0.04286949336528778
+          ],
+          [
+            "FILE",
+            0.00554681196808815
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "WORK",
+        "HARD",
+        "RESULT",
+        "GOOD"
+      ],
+      "sentence": "We work hard for a good result.",
+      "exact": true,
+      "semantic": true,
+      "judge_reason": "The sentence accurately conveys the meaning of the intended gloss sequence by stating that the effort (working hard) leads to a positive outcome (good result)."
+    },
+    {
+      "intended": [
+        "ME",
+        "WAIT",
+        "YOU",
+        "OFFICE"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "ME",
+            0.6474988460540771
+          ],
+          [
+            "NEED",
+            0.30264219641685486
+          ],
+          [
+            "SHOULD",
+            0.026065872982144356
+          ]
+        ],
+        [
+          [
+            "MAYBE",
+            0.3626755177974701
+          ],
+          [
+            "WHAT",
+            0.26775920391082764
+          ],
+          [
+            "BRING",
+            0.1778164654970169
+          ]
+        ],
+        [
+          [
+            "TRUE",
+            0.7542681097984314
+          ],
+          [
+            "YOU",
+            0.21302174031734467
+          ],
+          [
+            "HE",
+            0.01459964457899332
+          ]
+        ],
+        [
+          [
+            "OFFICE",
+            0.9979866743087769
+          ],
+          [
+            "ROOM",
+            0.00042663191561587155
+          ],
+          [
+            "INTRODUCE",
+            0.0001512577582616359
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "ME",
+        "NEED",
+        "TRUE",
+        "OFFICE"
+      ],
+      "sentence": "I need to be true to the office.",
+      "exact": false,
+      "semantic": false,
+      "judge_reason": "The sentence changes the meaning by introducing 'need to be true' and does not convey the intended action of 'waiting' for 'you' at the 'office'."
+    },
+    {
+      "intended": [
+        "WATER",
+        "DRINK",
+        "IMPORTANT",
+        "DAY"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "WATER",
+            0.9970000386238098
+          ],
+          [
+            "TALK",
+            0.0006010202341713011
+          ],
+          [
+            "MINUTE",
+            0.0003640411014202982
+          ]
+        ],
+        [
+          [
+            "DRINK",
+            0.9872123599052429
+          ],
+          [
+            "YESTERDAY",
+            0.00715700862929225
+          ],
+          [
+            "TOMORROW",
+            0.0016306068282574415
+          ]
+        ],
+        [
+          [
+            "IMPORTANT",
+            0.9981791973114014
+          ],
+          [
+            "FIND",
+            0.0002475087239872664
+          ],
+          [
+            "FREE",
+            6.766434671590105e-05
+          ]
+        ],
+        [
+          [
+            "DAY",
+            0.7190089225769043
+          ],
+          [
+            "STORE",
+            0.0338299535214901
+          ],
+          [
+            "BUSY",
+            0.027976416051387787
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "WATER",
+        "DRINK",
+        "IMPORTANT",
+        "DAY"
+      ],
+      "sentence": "Water drink is important today.",
+      "exact": true,
+      "semantic": false,
+      "judge_reason": "The sentence changes the meaning by implying that 'water drink' is a singular noun phrase, rather than indicating the action of drinking water. Additionally, 'today' changes the intended time reference from 'day' to a specific day."
+    },
+    {
+      "intended": [
+        "YOU",
+        "CHECK",
+        "COMPUTER",
+        "PLEASE"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "YOU",
+            0.6133630871772766
+          ],
+          [
+            "ASK",
+            0.33385902643203735
+          ],
+          [
+            "WHO",
+            0.010738007724285126
+          ]
+        ],
+        [
+          [
+            "CHECK",
+            0.9955037236213684
+          ],
+          [
+            "RESULT",
+            0.001251057954505086
+          ],
+          [
+            "SCHEDULE",
+            0.0004340162267908454
+          ]
+        ],
+        [
+          [
+            "COMPUTER",
+            0.9948554039001465
+          ],
+          [
+            "CAN",
+            0.0012902304297313094
+          ],
+          [
+            "POSSIBLE",
+            0.0006024994654580951
+          ]
+        ],
+        [
+          [
+            "PLEASE",
+            0.7664720416069031
+          ],
+          [
+            "WELCOME",
+            0.20638898015022278
+          ],
+          [
+            "HAPPY",
+            0.006925415713340044
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "YOU",
+        "CHECK",
+        "COMPUTER",
+        "PLEASE"
+      ],
+      "sentence": "You check the computer, please.",
+      "exact": true,
+      "semantic": true,
+      "judge_reason": "The sentence accurately preserves the meaning of the intended gloss sequence by maintaining the subject (YOU), the action (CHECK), and the object (COMPUTER), while adding 'the' and 'please' in a way that does not alter the overall meaning."
+    },
+    {
+      "intended": [
+        "ME",
+        "SEND",
+        "FILE",
+        "NOW"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "ME",
+            0.8443000912666321
+          ],
+          [
+            "SORRY",
+            0.1340322643518448
+          ],
+          [
+            "WE",
+            0.007029422093182802
+          ]
+        ],
+        [
+          [
+            "SEND",
+            0.9907740950584412
+          ],
+          [
+            "YESTERDAY",
+            0.001891272608190775
+          ],
+          [
+            "HUNDRED",
+            0.0015737736830487847
+          ]
+        ],
+        [
+          [
+            "SLOW",
+            0.6172729134559631
+          ],
+          [
+            "TAKE",
+            0.070928655564785
+          ],
+          [
+            "RESULT",
+            0.05880086123943329
+          ]
+        ],
+        [
+          [
+            "NOW",
+            0.9650669693946838
+          ],
+          [
+            "TODAY",
+            0.02801647037267685
+          ],
+          [
+            "CAR",
+            0.0019410172244533896
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "ME",
+        "SEND",
+        "SLOW",
+        "NOW"
+      ],
+      "sentence": "I send slow now.",
+      "exact": false,
+      "semantic": false,
+      "judge_reason": "The subject 'I' and the action 'send' are correct, but the adverb 'slow' changes the meaning of 'now' and implies a different manner of sending, which is not present in the intended gloss."
+    },
+    {
+      "intended": [
+        "MONEY",
+        "PROBLEM",
+        "WE",
+        "DISCUSS"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "MONEY",
+            0.9948943853378296
+          ],
+          [
+            "WHAT",
+            0.0009047780185937881
+          ],
+          [
+            "CHILD",
+            0.0005873379413969815
+          ]
+        ],
+        [
+          [
+            "PROBLEM",
+            0.9974538683891296
+          ],
+          [
+            "ME",
+            0.00018745113629847765
+          ],
+          [
+            "CREATE",
+            0.00016876870358828455
+          ]
+        ],
+        [
+          [
+            "WE",
+            0.9893074631690979
+          ],
+          [
+            "ME",
+            0.001193702919408679
+          ],
+          [
+            "TAKE",
+            0.0008222426986321807
+          ]
+        ],
+        [
+          [
+            "DISCUSS",
+            0.5365135073661804
+          ],
+          [
+            "MONEY",
+            0.1441182792186737
+          ],
+          [
+            "CHECK",
+            0.049859121441841125
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "MONEY",
+        "PROBLEM",
+        "WE",
+        "DISCUSS"
+      ],
+      "sentence": "We discuss the money problem.",
+      "exact": true,
+      "semantic": true,
+      "judge_reason": "The sentence accurately conveys the meaning of the intended gloss sequence by maintaining the subject (we), action (discuss), and object (the money problem) without altering the meaning."
+    },
+    {
+      "intended": [
+        "ME",
+        "LIKE",
+        "WORK",
+        "TEAM"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "ME",
+            0.9980520009994507
+          ],
+          [
+            "WE",
+            0.000272496574325487
+          ],
+          [
+            "PLEASE",
+            9.381536801811308e-05
+          ]
+        ],
+        [
+          [
+            "THANK-YOU",
+            0.3503393530845642
+          ],
+          [
+            "TELL",
+            0.1569501906633377
+          ],
+          [
+            "LIKE",
+            0.10238020122051239
+          ]
+        ],
+        [
+          [
+            "WORK",
+            0.9708794355392456
+          ],
+          [
+            "NIGHT",
+            0.011298641562461853
+          ],
+          [
+            "SLOW",
+            0.004715017043054104
+          ]
+        ],
+        [
+          [
+            "TEAM",
+            0.998202919960022
+          ],
+          [
+            "NOW",
+            0.00021035880490671843
+          ],
+          [
+            "SMILE",
+            0.00017594046948943287
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "ME",
+        "THANK-YOU",
+        "WORK",
+        "TEAM"
+      ],
+      "sentence": "I thank you for the work, team.",
+      "exact": false,
+      "semantic": false,
+      "judge_reason": "The sentence changes the meaning from expressing personal liking for the work with the team to expressing gratitude for the work done by the team."
+    },
+    {
+      "intended": [
+        "HELP",
+        "ME",
+        "OPEN",
+        "DOCUMENT"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "HELP",
+            0.7994603514671326
+          ],
+          [
+            "IMPOSSIBLE",
+            0.05980008840560913
+          ],
+          [
+            "ROOM",
+            0.016846466809511185
+          ]
+        ],
+        [
+          [
+            "ME",
+            0.9924963712692261
+          ],
+          [
+            "SORRY",
+            0.0043798042461276054
+          ],
+          [
+            "WE",
+            0.0006466326303780079
+          ]
+        ],
+        [
+          [
+            "CLIENT",
+            0.34487184882164
+          ],
+          [
+            "WORRIED",
+            0.31969723105430603
+          ],
+          [
+            "CLOSE",
+            0.11276702582836151
+          ]
+        ],
+        [
+          [
+            "DOCUMENT",
+            0.9929212927818298
+          ],
+          [
+            "RIGHT",
+            0.0007546815904788673
+          ],
+          [
+            "IMPOSSIBLE",
+            0.0006637091864831746
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "HELP",
+        "ME",
+        "CLIENT",
+        "DOCUMENT"
+      ],
+      "sentence": "Help me with the document.",
+      "exact": false,
+      "semantic": false,
+      "judge_reason": "The sentence changes the action from 'open' to 'with', which alters the intended meaning."
+    },
+    {
+      "intended": [
+        "WE",
+        "FINISH",
+        "GOOD",
+        "WORK",
+        "TODAY"
+      ],
+      "substitutions": {},
+      "emitted_positions": [
+        [
+          [
+            "WE",
+            0.9980422258377075
+          ],
+          [
+            "FALSE",
+            0.0002665753709152341
+          ],
+          [
+            "TAKE",
+            0.00016027374658733606
+          ]
+        ],
+        [
+          [
+            "FINISH",
+            0.9714868068695068
+          ],
+          [
+            "SELL",
+            0.0164383165538311
+          ],
+          [
+            "ANGRY",
+            0.001195062417536974
+          ]
+        ],
+        [
+          [
+            "GOOD",
+            0.8138682246208191
+          ],
+          [
+            "THANK-YOU",
+            0.1785188764333725
+          ],
+          [
+            "HAPPY",
+            0.0023191359359771013
+          ]
+        ],
+        [
+          [
+            "WORK",
+            0.9067422151565552
+          ],
+          [
+            "TIME",
+            0.0404336042702198
+          ],
+          [
+            "SLOW",
+            0.01473729033023119
+          ]
+        ],
+        [
+          [
+            "NOW",
+            0.9413871765136719
+          ],
+          [
+            "TODAY",
+            0.054631877690553665
+          ],
+          [
+            "TEAM",
+            0.0007343758479692042
+          ]
+        ]
+      ],
+      "resolved_glosses": [
+        "WE",
+        "FINISH",
+        "GOOD",
+        "WORK",
+        "NOW"
+      ],
+      "sentence": "We finish good work now.",
+      "exact": false,
+      "semantic": false,
+      "judge_reason": "The sentence changes the time reference from 'today' to 'now', which alters the intended meaning."
+    }
+  ]
+}

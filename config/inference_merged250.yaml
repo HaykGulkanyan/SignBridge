@@ -1,0 +1,47 @@
+﻿# Inference config for the 250-class MERGED model (runs/20260730-2226, ASL Citizen + Sem-Lex).
+# The DEFAULT config (inference.yaml) stays pinned to the 171-class model.
+# Run the demo on the 250-class model with:
+#     signbridge run --config config\inference_merged250.yaml
+# Everything except the checkpoint and demo vocab is identical to inference.yaml.
+
+model:
+  checkpoint: runs/20260730-2226/export/model_ts.pt
+  device: auto
+
+camera:
+  index: 0
+  width: 640
+  height: 480
+
+window:
+  classification_stride: 3
+
+emission:
+  confidence_threshold: 0.7
+  consecutive_windows: 2
+  suppress_repeat_s: 1.0
+
+motion_gate:
+  start_threshold: 0.015
+  stop_threshold: 0.008
+  n_idle_frames: 15
+
+utterance:
+  end_silence_s: 1.2
+
+demo:
+  enabled: false            # set true for demo mode (masked to demo_vocab_250)
+  vocab: config/demo_vocab_250.yaml
+
+llm:
+  enabled: true
+  model: gpt-4o-mini
+  timeout_s: 10.0
+  max_retries: 3
+  context_sentences: 6
+  confusions_path: reports/confusions.json
+  log_path: logs/llm_requests.jsonl
+
+tts:
+  rate: 175
+

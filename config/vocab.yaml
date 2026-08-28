@@ -1,0 +1,304 @@
+# SignBridge TARGET vocabulary — 196 unique glosses, organized by category.
+# This is the wish-list. The TRAINING vocabulary is the subset that
+# scripts/filter_vocab.py finds in ASL Citizen (plus any self-recorded glosses);
+# the model's output layer contains exactly the training vocabulary.
+#
+# Spelling rules: uppercase; hyphens join multi-word glosses (GOOD-MORNING);
+# apostrophes allowed (DON'T-UNDERSTAND). Matching against the dataset
+# normalizes away hyphens/apostrophes/spaces, so these are display forms.
+
+categories:
+  greetings_social:
+    - HELLO
+    - HI
+    - GOOD-MORNING
+    - GOOD-AFTERNOON
+    - GOOD-NIGHT
+    - GOODBYE
+    - SEE-YOU-LATER
+    - WELCOME
+    - THANK-YOU
+    - PLEASE
+    - SORRY
+    - EXCUSE-ME
+    - NICE
+    - MEET
+    - FRIEND
+    - NAME
+    - INTRODUCE
+    - HAPPY
+    - SMILE
+    - CONGRATULATIONS
+  pronouns_people:
+    - ME
+    - YOU
+    - WE
+    - THEY
+    - HE
+    - SHE
+    - MY
+    - YOUR
+    - OUR
+    - PERSON
+    - PEOPLE
+    - MAN
+    - WOMAN
+    - CHILD
+    - FAMILY
+  basic_conversation:
+    # YES/NO (like TRUE/FALSE below) must stay quoted: unquoted they are YAML
+    # booleans, which silently corrupts the vocabulary.
+    - "YES"
+    - "NO"
+    - MAYBE
+    - KNOW
+    - UNDERSTAND
+    - DON'T-UNDERSTAND
+    - LEARN
+    - TEACH
+    - EXPLAIN
+    - SHOW
+    - TELL
+    - ASK
+    - ANSWER
+    - QUESTION
+    - REPEAT
+    - AGAIN
+    - SLOW
+    - FAST
+    - WAIT
+    - STOP
+    - START
+    - FINISH
+    - CONTINUE
+    - CHANGE
+    - HELP
+  workplace_meetings:
+    - WORK
+    - JOB
+    - COMPANY
+    - OFFICE
+    - TEAM
+    - MANAGER
+    - EMPLOYEE
+    - CUSTOMER
+    - CLIENT
+    - PROJECT
+    - TASK
+    - PLAN
+    - IDEA
+    - GOAL
+    - RESULT
+    - PROBLEM
+    - SOLUTION
+    - MEETING
+    - DISCUSS
+    - TALK
+    - LISTEN
+    - READ
+    - WRITE
+    - DOCUMENT
+    - FILE
+    - COMPUTER
+    - PHONE
+    - EMAIL
+    - MESSAGE
+    - ONLINE
+    - VIDEO
+    - CALL
+    - SCHEDULE
+    - TIME
+    - TODAY
+    - TOMORROW
+    - YESTERDAY
+    - DEADLINE
+    - IMPORTANT
+    - READY
+  common_actions:
+    - GO
+    - COME
+    - MOVE
+    - GIVE
+    - TAKE
+    - BRING
+    - SEND
+    - RECEIVE
+    - BUY
+    - SELL
+    - PAY
+    - USE
+    - MAKE
+    - CREATE
+    - BUILD
+    - OPEN
+    - CLOSE
+    - FIND
+    - SEARCH
+    - CHECK
+    - TRY
+    - NEED
+    - WANT
+    - LIKE
+  questions_modality:
+    - WHAT
+    - WHERE
+    - WHEN
+    - WHO
+    - WHY
+    - HOW
+    - WHICH
+    - HOW-MANY
+    - HOW-MUCH
+    - CAN
+    - CANNOT
+    - SHOULD
+    - MUST
+    - MAY
+    - "TRUE"
+    - "FALSE"
+    - RIGHT
+    - WRONG
+    - CORRECT
+    - EXAMPLE
+  numbers_time:
+    - ONE
+    - TWO
+    - THREE
+    - FOUR
+    - FIVE
+    - TEN
+    - HUNDRED
+    - FIRST
+    - LAST
+    - NEXT
+    - NOW
+    - MORNING
+    - AFTERNOON
+    - NIGHT
+    - WEEK
+    - MONTH
+    - YEAR
+    - HOUR
+    - MINUTE
+    - DAY
+  feelings_states:
+    - SAD
+    - ANGRY
+    - TIRED
+    - SICK
+    - BUSY
+    - FREE
+    - AFRAID
+    - WORRIED
+    - EXCITED
+    - CONFUSED
+    - EASY
+    - HARD
+    - GOOD
+    - BAD
+    - BETTER
+    - POSSIBLE
+    - IMPOSSIBLE
+  # ---- Expansion batch (2026-07-23): conversational-value selection --------
+  # Trimmed 2026-07-23 from 136 to 79 additions (250 classes total) after the
+  # 307-class run failed the no-regression gates. The 57 cuts and evidence are
+  # in DECISIONS.md #23/#25.
+  expansion_function:
+    - NOT
+    - NONE
+    - NOTHING
+    - NEVER
+    - MANY
+    - MORE
+    - ALWAYS
+    - OFTEN
+    - ENOUGH
+    - MOST
+    - AND
+    - OR
+    - BECAUSE
+    - IF
+    - IN
+    - WITH
+    - WITHOUT
+    - THERE
+    - FROM
+    - TO
+    - UNDER
+    - NEAR
+    - FAR
+    - OTHER
+    - SAME
+    - DIFFERENT
+  expansion_verbs:
+    - THINK
+    - HAVE
+    - SEE
+    - HEAR
+    - LIVE
+    - REMEMBER
+    - DECIDE
+    - VISIT
+    - LEAVE
+    - ARRIVE
+    - DRIVE
+    - PRACTICE
+    - HOPE
+    - LOVE
+    - SIGN
+    - JOIN
+  expansion_nouns:
+    - FATHER
+    - SISTER
+    - BROTHER
+    - SON
+    - BABY
+    - HUSBAND
+    - GRANDFATHER
+    - COUSIN
+    - MONDAY
+    - WEDNESDAY
+    - THURSDAY
+    - SUNDAY
+    - BATHROOM
+    - RESTAURANT
+    - BANK
+    - CHURCH
+    - CITY
+    - PAIN
+    - HUNGRY
+    - THIRSTY
+    - COLD
+    - HOT
+    - HEADACHE
+  expansion_social_safety:
+    - DEAF
+    - HEARING
+    - INTERPRETER
+    - LANGUAGE
+    - SAFE
+    - DANGER
+    - FIRE
+    - ACCIDENT
+    - RAIN
+    - OLD
+    - YOUNG
+    - NEW
+    - BIG
+    - SMALL
+  daily_needs:
+    - FOOD
+    - WATER
+    - DRINK
+    - HOME
+    - ROOM
+    - CAR
+    - TRAVEL
+    - DOCTOR
+    - HOSPITAL
+    - MEDICINE
+    - MONEY
+    - STORE
+    - REST
+    - SLEEP
+    - EMERGENCY

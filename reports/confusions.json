@@ -1,0 +1,272 @@
+[
+  {
+    "pair": [
+      "GOOD",
+      "THANK-YOU"
+    ],
+    "count": 9,
+    "a_confused_as_b": 7,
+    "b_confused_as_a": 2
+  },
+  {
+    "pair": [
+      "CREATE",
+      "MAKE"
+    ],
+    "count": 9,
+    "a_confused_as_b": 7,
+    "b_confused_as_a": 2
+  },
+  {
+    "pair": [
+      "NEED",
+      "SHOULD"
+    ],
+    "count": 8,
+    "a_confused_as_b": 5,
+    "b_confused_as_a": 3
+  },
+  {
+    "pair": [
+      "EXAMPLE",
+      "SHOW"
+    ],
+    "count": 7,
+    "a_confused_as_b": 2,
+    "b_confused_as_a": 5
+  },
+  {
+    "pair": [
+      "ANSWER",
+      "GO"
+    ],
+    "count": 7,
+    "a_confused_as_b": 6,
+    "b_confused_as_a": 1
+  },
+  {
+    "pair": [
+      "NOW",
+      "TODAY"
+    ],
+    "count": 6,
+    "a_confused_as_b": 2,
+    "b_confused_as_a": 4
+  },
+  {
+    "pair": [
+      "HOUR",
+      "MINUTE"
+    ],
+    "count": 6,
+    "a_confused_as_b": 4,
+    "b_confused_as_a": 2
+  },
+  {
+    "pair": [
+      "BUSY",
+      "VIDEO"
+    ],
+    "count": 6,
+    "a_confused_as_b": 0,
+    "b_confused_as_a": 6
+  },
+  {
+    "pair": [
+      "TALK",
+      "WATER"
+    ],
+    "count": 4,
+    "a_confused_as_b": 3,
+    "b_confused_as_a": 1
+  },
+  {
+    "pair": [
+      "MONEY",
+      "WHY"
+    ],
+    "count": 4,
+    "a_confused_as_b": 4,
+    "b_confused_as_a": 0
+  },
+  {
+    "pair": [
+      "CAN",
+      "POSSIBLE"
+    ],
+    "count": 4,
+    "a_confused_as_b": 1,
+    "b_confused_as_a": 3
+  },
+  {
+    "pair": [
+      "BUY",
+      "STORE"
+    ],
+    "count": 4,
+    "a_confused_as_b": 4,
+    "b_confused_as_a": 0
+  },
+  {
+    "pair": [
+      "AFTERNOON",
+      "VIDEO"
+    ],
+    "count": 4,
+    "a_confused_as_b": 1,
+    "b_confused_as_a": 3
+  },
+  {
+    "pair": [
+      "WAIT",
+      "WANT"
+    ],
+    "count": 3,
+    "a_confused_as_b": 0,
+    "b_confused_as_a": 3
+  },
+  {
+    "pair": [
+      "SELL",
+      "STORE"
+    ],
+    "count": 3,
+    "a_confused_as_b": 2,
+    "b_confused_as_a": 1
+  },
+  {
+    "pair": [
+      "MY",
+      "PLEASE"
+    ],
+    "count": 3,
+    "a_confused_as_b": 2,
+    "b_confused_as_a": 1
+  },
+  {
+    "pair": [
+      "MESSAGE",
+      "WHICH"
+    ],
+    "count": 3,
+    "a_confused_as_b": 2,
+    "b_confused_as_a": 1
+  },
+  {
+    "pair": [
+      "MAKE",
+      "YEAR"
+    ],
+    "count": 3,
+    "a_confused_as_b": 3,
+    "b_confused_as_a": 0
+  },
+  {
+    "pair": [
+      "BUSY",
+      "NIGHT"
+    ],
+    "count": 3,
+    "a_confused_as_b": 0,
+    "b_confused_as_a": 3
+  },
+  {
+    "pair": [
+      "ASK",
+      "MUST"
+    ],
+    "count": 3,
+    "a_confused_as_b": 1,
+    "b_confused_as_a": 2
+  },
+  {
+    "pair": [
+      "TRUE",
+      "YOU"
+    ],
+    "count": 2,
+    "a_confused_as_b": 0,
+    "b_confused_as_a": 2
+  },
+  {
+    "pair": [
+      "TALK",
+      "WOMAN"
+    ],
+    "count": 2,
+    "a_confused_as_b": 0,
+    "b_confused_as_a": 2
+  },
+  {
+    "pair": [
+      "SAD",
+      "WAIT"
+    ],
+    "count": 2,
+    "a_confused_as_b": 0,
+    "b_confused_as_a": 2
+  },
+  {
+    "pair": [
+      "NIGHT",
+      "SLOW"
+    ],
+    "count": 2,
+    "a_confused_as_b": 2,
+    "b_confused_as_a": 0
+  },
+  {
+    "pair": [
+      "MUST",
+      "NEED"
+    ],
+    "count": 2,
+    "a_confused_as_b": 0,
+    "b_confused_as_a": 2
+  },
+  {
+    "pair": [
+      "HOME",
+      "MONEY"
+    ],
+    "count": 2,
+    "a_confused_as_b": 0,
+    "b_confused_as_a": 2
+  },
+  {
+    "pair": [
+      "HE",
+      "THEY"
+    ],
+    "count": 2,
+    "a_confused_as_b": 0,
+    "b_confused_as_a": 2
+  },
+  {
+    "pair": [
+      "HAPPY",
+      "PLEASE"
+    ],
+    "count": 2,
+    "a_confused_as_b": 1,
+    "b_confused_as_a": 1
+  },
+  {
+    "pair": [
+      "GOODBYE",
+      "TALK"
+    ],
+    "count": 2,
+    "a_confused_as_b": 0,
+    "b_confused_as_a": 2
+  },
+  {
+    "pair": [
+      "FILE",
+      "NIGHT"
+    ],
+    "count": 2,
+    "a_confused_as_b": 2,
+    "b_confused_as_a": 0
+  }
+]
