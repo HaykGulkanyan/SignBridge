@@ -17,3 +17,6 @@ Sem_Lex/
 
 # Test cache
 .pytest_cache/
+
+# Dataset archives (~43 GB / ~44 GB)
+*.zip

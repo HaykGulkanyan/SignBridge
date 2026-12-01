@@ -104,6 +104,20 @@ $env:OPENAI_API_KEY = "sk-your-key-here"          # current window only
 Everything except `signbridge run` (without `--no-llm`) and
 `eval\sentence_accuracy.py` works without a key.
 
+### 1.4 Restore trained models and keypoints (fresh clone)
+
+`runs\` (trained models) and `data\keypoints-*\` (extracted keypoints) are
+not in git. They are attached to the `artifacts-2026-12-01` GitHub Release.
+Restore them from the repo root, and you can skip section 2 entirely:
+
+```powershell
+gh release download artifacts-2026-12-01 --dir _restore
+tar -xzf _restore\runs.tar.gz
+tar -xzf _restore\keypoints-ba2f62e9.tar.gz
+tar -xzf _restore\keypoints-semlex-7c947fcd.tar.gz
+Remove-Item -Recurse _restore
+```
+
 ---
 
 ## 2. Data pipeline (run in order)
